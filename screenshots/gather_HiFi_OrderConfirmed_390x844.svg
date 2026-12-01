@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" fill="none">
+  <!-- Background Canvas -->
+  <rect width="390" height="844" rx="40" fill="#F7F4EF"/>
+
+  <!-- Status Bar -->
+  <rect x="0" y="0" width="390" height="44" fill="#F7F4EF"/>
+  <text x="32" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" fill="#222820">9:41</text>
+  <circle cx="340" cy="26" r="4" fill="#222820"/>
+  <rect x="350" y="21" width="18" height="10" rx="3" stroke="#222820" stroke-width="1.5"/>
+
+  <!-- Top App Bar with Step 3/3 Indicator -->
+  <text x="24" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#222820">Order Confirmed (3/3)</text>
+  <rect x="24" y="102" width="105" height="4" rx="2" fill="#2E7D32"/>
+  <rect x="137" y="102" width="105" height="4" rx="2" fill="#2E7D32"/>
+  <rect x="250" y="102" width="116" height="4" rx="2" fill="#2E7D32"/>
+
+  <!-- Hero Success Card -->
+  <rect x="24" y="128" width="342" height="184" rx="16" fill="#E8F5E9" stroke="#C8E6C9"/>
+  <circle cx="195" cy="176" r="24" fill="#2E7D32"/>
+  <path d="M185 176 L192 183 L206 169" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="195" y="226" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#222820" text-anchor="middle">Good things are on their way.</text>
+  <text x="195" y="252" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#686E64" text-anchor="middle">Order #GTH-4082 · Paid via UPI</text>
+  <text x="195" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#2E7D32" text-anchor="middle">Receipt sent to priya.sharma@email.com</text>
+
+  <!-- Maker Dispatch Breakdown -->
+  <text x="24" y="344" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#222820">Maker Dispatch Schedule</text>
+
+  <!-- Package 1 -->
+  <rect x="24" y="358" width="342" height="84" rx="12" fill="#FFFFFF" stroke="#E5E0D8"/>
+  <text x="40" y="384" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#A64028">PACKAGE 1 · JAIPUR CRAFTS</text>
+  <text x="40" y="404" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#222820">Everyday Ceramic Mug (Stoneware)</text>
+  <text x="40" y="424" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#2E7D32">Estimated Delivery: Thu, 4 Dec</text>
+
+  <!-- Package 2 -->
+  <rect x="24" y="454" width="342" height="84" rx="12" fill="#FFFFFF" stroke="#E5E0D8"/>
+  <text x="40" y="480" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#A64028">PACKAGE 2 · EARTHEN ROOTS</text>
+  <text x="40" y="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#222820">Handwoven Linen Throw</text>
+  <text x="40" y="520" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#2E7D32">Estimated Delivery: Sat, 6 Dec</text>
+
+  <!-- Delivery Summary Card -->
+  <rect x="24" y="554" width="342" height="86" rx="12" fill="#FFFFFF" stroke="#E5E0D8"/>
+  <text x="40" y="578" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#686E64">DELIVERING TO</text>
+  <text x="40" y="598" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#222820">Priya Sharma · Indiranagar, Bengaluru</text>
+  <text x="40" y="618" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#686E64">Total Paid: $82.50 (Consolidated Shipping: FREE)</text>
+
+  <!-- Sticky Action Buttons -->
+  <rect x="24" y="664" width="342" height="48" rx="12" fill="#A64028"/>
+  <text x="195" y="693" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Track Live Order</text>
+  <rect x="24" y="722" width="342" height="44" rx="12" fill="#FFFFFF" stroke="#E5E0D8"/>
+  <text x="195" y="749" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#222820" text-anchor="middle">Continue Exploring Makers</text>
+</svg>

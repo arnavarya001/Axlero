@@ -20,8 +20,10 @@ Welcome to the official repository for **Axlero UI/UX Design Internship (Group 1
 
 - 📄 **[Work Distribution Document (Markdown)](./work-distribution-group-1.md)** — Comprehensive task breakdown, week-by-week ownership, and review compliance guidelines.
 - 📥 **[Work Distribution Document (PDF Download)](./Work_Distribution_Document_Group_1.pdf)** — Official submission-ready PDF for mentor review.
-- 🕒 **[Daily Commit Log (Audit Verification)](./daily-log.md)** — Record of **16 verified commit days** (Substantially surpassing the 10-day Axlero threshold).
+- 🕒 **[Daily Commit Log (Audit Verification)](./daily-log.md)** — Record of **18 verified commit days** (Mid Review passed; tracking cleanly to 20-day Final Review).
 - 👑 **[Team Lead Governance Log](./lead-progress-log.md)** — Sprint governance, architecture reviews, and sprint logs by Arnav Arya.
+- 🧪 **[Interactive Prototype QA & Usability Report](./research/prototype-qa-and-usability-testing.md)** — End-to-end verification of 6 clickable flows, scroll pinning, and 3-screen checkout constraints.
+- 📊 **[Competitive Landscape & Feature Benchmarking](./research/competitive-analysis.md)** — Comparative analysis against Etsy, Artisan Boutique, and Amazon Handmade.
 - 🚀 **[Week 4 Sprint Backlog & Audit](./research/week-4-sprint-backlog-and-audit.md)** — Final Month 1 sprint roadmap, interactive prototype checklist, and submission verification.
 - 🎨 **[Design System Component Audit Matrix](./design-tokens/design-system-audit-matrix.md)** — Token inheritance verification, Auto-Layout compliance, and variant testing.
 - 🗺️ **[Information Architecture & Category Taxonomy](./research/information-architecture-spec.md)** — Navigation hierarchy tree, 8-category artisan taxonomy, and mobile deep-linking schema.
@@ -80,5 +82,5 @@ gather. Marketplace Figma Workspace
 
 - **Week 1 (8–15 Nov):** Foundation & Wireframes — **✅ Complete**
 - **Week 2 (16–22 Nov):** Design System & UI Kit — **✅ Complete**
-- **Week 3 (23–29 Nov):** High-Fidelity UI & Mid Review — **✅ Complete (16 Days Logged)**
-- **Week 4 (30 Nov–6 Dec):** Interactive Prototyping & Developer Handoff — **🎯 Active Sprint**
+- **Week 3 (23–29 Nov):** High-Fidelity UI & Mid Review — **✅ Complete**
+- **Week 4 (30 Nov–6 Dec):** Interactive Prototyping & Developer Handoff — **🎯 Active Sprint (18 Commit Days Logged)**
