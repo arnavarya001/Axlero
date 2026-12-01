@@ -45,13 +45,14 @@ Welcome to the official repository for **Axlero UI/UX Design Internship (Group 1
 
 ---
 
-## 🎨 Official Figma Workspace: "gather."
+## 🎨 Official Figma Workspaces
 
-All project deliverables are engineered inside the primary Figma file:
+All project deliverables are engineered using the 3-page consolidated architecture across the team's primary Figma files:
 
 | Project | Figma File Link | Access Level | Structure |
 |:---|:---|:---:|:---|
-| **gather. (Marketplace App)** | [Open gather. on Figma](https://www.figma.com/design/mzxRxVZF9eTfuu8vupSgu7/Untitled?node-id=2-7&t=B5VtsuspRAc58pje-1) | Can View / Edit | **3 Consolidated Milestones (All 7 Axlero Sections Included)** |
+| **Axlero - P1 Marketplace (Bazaar)** | [Open Axlero - P1 Marketplace](https://www.figma.com/design/heSsWnpBLEQYwlNRyqAW5t/Axlero---P1-Marketplace?node-id=0-1&t=cUYFj1lIYUfqiZT0-1) | Can View / Edit | **3 Pages:** Foundations (Cover, IA, Personas, Journey Map, Wireframes, Design System, AI Assets), Hi-Fi UI (`Bazaar` 6 consumer + 2 vendor screens), Prototype & Handoff |
+| **gather. (Marketplace App)** | [Open gather. on Figma](https://www.figma.com/design/mzxRxVZF9eTfuu8vupSgu7/Untitled?node-id=2-7&t=B5VtsuspRAc58pje-1) | Can View / Edit | **3 Pages:** Foundations (`gather.` UI Kit), Hi-Fi UI (6 consumer + 2 vendor screens), Prototype & Handoff |
 
 ---
 

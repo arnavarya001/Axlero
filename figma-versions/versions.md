@@ -8,7 +8,8 @@ In accordance with Section 2 of the Axlero PRD (`uiux.pdf`), all design delivera
 
 | Workspace Role | Project Name | Direct Link | Access Level | Description |
 |:---|:---|:---|:---:|:---|
-| **⭐ Master Team File** | **gather. (Marketplace App)** | [Open gather. on Figma](https://www.figma.com/design/mzxRxVZF9eTfuu8vupSgu7/Untitled?node-id=2-7&t=B5VtsuspRAc58pje-1) | Can View / Edit | **Primary Evaluation File.** 3-page consolidated architecture containing all 7 deliverables. |
+| **⭐ Primary Team File** | **Axlero - P1 Marketplace (Bazaar)** | [Open Axlero - P1 Marketplace](https://www.figma.com/design/heSsWnpBLEQYwlNRyqAW5t/Axlero---P1-Marketplace?node-id=0-1&t=cUYFj1lIYUfqiZT0-1) | Can View / Edit | **Complete 3-Page Marketplace File.** Includes Foundations (Cover, IA, Personas, Journey Map, Wireframes, Design System, AI Image Assets), High-Fidelity UI (`Bazaar` 6 consumer + 2 vendor screens), Prototype & Overlay, and Developer Handoff. |
+| **⭐ Companion File** | **gather. (Marketplace App)** | [Open gather. on Figma](https://www.figma.com/design/mzxRxVZF9eTfuu8vupSgu7/Untitled?node-id=2-7&t=B5VtsuspRAc58pje-1) | Can View / Edit | **3-Page Consolidated Architecture.** Terracotta & Canvas design system, 6 consumer screens, 2 vendor screens, prototype, and handoff specs. |
 
 ---
 
@@ -18,17 +19,17 @@ In accordance with Section 2 of the Axlero PRD (`uiux.pdf`), all design delivera
 
 | Date | Milestone Title | Description | Contributor | Target Figma File |
 |:---:|:---|:---|:---:|:---|
-| **11 Nov 2026** | `[Week 1] File Setup` | Initialized 3 milestone pages, Cover frame, and UX rationale flow. | Arnav Arya | gather. |
-| **14 Nov 2026** | `[Week 1] UX & Wireframes` | Completed grayscale structural wireframes for Home, Search, PDP, and Cart. | Sajjad & Team | gather. |
-| **17 Nov 2026** | `[Week 2] Design System` | Built Gather UI kit, Terracotta/Canvas tokens, typography, and card variants. | Sajjad & Arnav | gather. |
-| **18 Nov 2026** | `[Week 2] Tokens & UI Kit` | Exported official design tokens (JSON/CSS) and navigation specifications. | Arnav Arya | gather. & GitHub |
-| **23 Nov 2026** | `[Week 3] Hi-Fi Screens` | Finalized Consumer (Home to Order Confirmed) and Vendor High-Fidelity UI. | Arnav Arya & Team | gather. |
-| **24 Nov 2026** | `[Week 4] Prototype & Spec` | Linked interactive flows and prepared developer handoff specifications. | Arnav Arya & Team | gather. |
+| **11 Nov 2026** | `[Week 1] File Setup` | Initialized 3 milestone pages, Cover frame, IA diagrams, and personas. | Arnav Arya | Axlero - P1 Marketplace & gather. |
+| **14 Nov 2026** | `[Week 1] UX & Wireframes` | Completed grayscale structural wireframes for Home, Search, PDP, Cart, Checkout. | Sajjad & Team | Axlero - P1 Marketplace & gather. |
+| **17 Nov 2026** | `[Week 2] Design System` | Built color swatches, semantic tokens, typography scales, and component variants. | Sajjad & Arnav | Axlero - P1 Marketplace & gather. |
+| **18 Nov 2026** | `[Week 2] Tokens & UI Kit` | Exported official design tokens (JSON/CSS) and navigation specifications. | Arnav Arya | Axlero - P1 Marketplace & GitHub |
+| **23 Nov 2026** | `[Week 3] Hi-Fi Screens` | Finalized Consumer (Home to Order Confirmed) and Vendor High-Fidelity UI. | Arnav Arya & Team | Axlero - P1 Marketplace & gather. |
+| **01 Dec 2026** | `[Week 4] Prototype & Spec` | Connected clickable flows, Added-to-Cart overlay, and 6-part Developer Handoff. | Arnav Arya & Team | Axlero - P1 Marketplace & gather. |
 
 ---
 
-## 📐 3-Page Architecture Verification
+## 📐 3-Page Architecture Verification (Both Files)
 
-- **`01-04 · Foundations`** — Houses `01_Cover`, `02_Research & Flows`, `03_Wireframes`, and `04_Design System (Gather UI kit)`.
-- **`05 · High-Fidelity UI`** — Houses Consumer flow (`Home` ➔ `Search` ➔ `Product` ➔ `Cart` ➔ `Checkout` ➔ `Order confirmed`) and Vendor flow (`Sales overview` & `Add product`).
-- **`06-07 · Prototype & Handoff`** — Houses `06_Prototype` interactive flows and `07_Developer Handoff · Specifications`.
+- **`01-04 · Foundations`** — Houses `01_Cover`, `IA and User Flow`, `03_Wireframes` (5 grayscale screens), `04_Design System` (Buttons, Input Field, Product Card, Top/Bottom bars, Color swatches, Typography, 8pt spacing grid), `Section: Research` (Personas & Journey map), and AI product image assets.
+- **`05 · High-Fidelity UI`** — Houses Consumer flow (`Home`, `Category Search`, `Product Detail`, `Cart`, `Checkout`, `Order Confirmed`) and Vendor flow (`Vendor - Sales Analytics` & `Vendor - Add Product`).
+- **`06-07 · Prototype & Handoff`** — Houses `Overlay - Added to cart`, `06 · Prototype` (interactive flow connections), and `07 · Developer Handoff`.
