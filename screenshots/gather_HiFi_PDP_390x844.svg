@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" fill="none">
+  <!-- Background Canvas -->
+  <rect width="390" height="844" rx="40" fill="#F7F4EF"/>
+
+  <!-- Status Bar -->
+  <rect x="0" y="0" width="390" height="44" fill="#F7F4EF"/>
+  <text x="32" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" fill="#222820">9:41</text>
+  <circle cx="340" cy="26" r="4" fill="#222820"/>
+  <rect x="350" y="21" width="18" height="10" rx="3" stroke="#222820" stroke-width="1.5"/>
+
+  <!-- Top App Bar -->
+  <rect x="24" y="56" width="36" height="36" rx="10" fill="#FFFFFF" stroke="#E5E0D8"/>
+  <path d="M44 74 L38 74 L42 68" stroke="#222820" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="195" y="79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#222820" text-anchor="middle">Product Detail</text>
+  <rect x="330" y="56" width="36" height="36" rx="10" fill="#FFFFFF" stroke="#E5E0D8"/>
+  <path d="M348 81 L341 74 A4.5 4.5 0 0 1 348 68 A4.5 4.5 0 0 1 355 74 Z" stroke="#A64028" stroke-width="1.5" fill="none"/>
+
+  <!-- Product Gallery Container -->
+  <rect x="24" y="108" width="342" height="248" rx="16" fill="#EAE5DC"/>
+  <rect x="140" y="160" width="110" height="120" rx="14" fill="#D5C8B8"/>
+  <path d="M250 185 C270 185 270 235 250 235" stroke="#A64028" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <rect x="36" y="324" width="84" height="20" rx="10" fill="#FFFFFF"/>
+  <text x="78" y="338" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-weight="600" fill="#2E7D32" text-anchor="middle">● In Stock (6)</text>
+  <!-- Carousel Dots -->
+  <circle cx="183" cy="342" r="4" fill="#A64028"/>
+  <circle cx="197" cy="342" r="3" fill="#FFFFFF"/>
+  <circle cx="209" cy="342" r="3" fill="#FFFFFF"/>
+
+  <!-- Vendor Identity Strip -->
+  <rect x="24" y="370" width="342" height="52" rx="12" fill="#FFFFFF" stroke="#E5E0D8"/>
+  <circle cx="48" cy="396" r="14" fill="#A64028"/>
+  <text x="48" y="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">J</text>
+  <text x="72" y="392" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#222820">Jaipur Studio Crafts</text>
+  <text x="72" y="408" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#686E64">★ 4.8 (124 reviews) · Verified Maker</text>
+  <text x="352" y="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#A64028" text-anchor="end">Visit →</text>
+
+  <!-- Title & Price -->
+  <text x="24" y="454" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#222820">Everyday Ceramic Mug</text>
+  <text x="24" y="482" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="800" fill="#222820">$28.00</text>
+  <text x="102" y="482" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#686E64" text-decoration="line-through">$35.00</text>
+  <rect x="150" y="466" width="52" height="20" rx="6" fill="#E8F5E9"/>
+  <text x="176" y="480" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#2E7D32" text-anchor="middle">-20%</text>
+
+  <!-- Variant Selector (Glaze / Finish) -->
+  <text x="24" y="518" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#222820">Finish: Sand Stoneware</text>
+  <rect x="24" y="530" width="106" height="38" rx="10" fill="#FFFFFF" stroke="#A64028" stroke-width="1.5"/>
+  <text x="77" y="553" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#A64028" text-anchor="middle">Sand (Active)</text>
+  <rect x="140" y="530" width="106" height="38" rx="10" fill="#FFFFFF" stroke="#E5E0D8"/>
+  <text x="193" y="553" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#222820" text-anchor="middle">Terracotta</text>
+  <rect x="256" y="530" width="110" height="38" rx="10" fill="#FFFFFF" stroke="#E5E0D8"/>
+  <text x="311" y="553" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#222820" text-anchor="middle">Moss Glaze</text>
+
+  <!-- Description & Consolidated Shipping Note -->
+  <text x="24" y="596" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#222820">About this piece</text>
+  <text x="24" y="616" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#686E64">Wheel-thrown stoneware mug fired at 1220°C with food-safe</text>
+  <text x="24" y="634" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#686E64">matte glaze. Microwave and dishwasher safe (320ml capacity).</text>
+  <rect x="24" y="654" width="342" height="44" rx="10" fill="#FFFFFF" stroke="#E5E0D8"/>
+  <text x="40" y="680" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#2E7D32">✓ Eligible for Consolidated Free Delivery (2–4 days)</text>
+
+  <!-- Sticky Bottom Action Bar -->
+  <rect x="0" y="740" width="390" height="104" fill="#FFFFFF" stroke="#E5E0D8"/>
+  <rect x="24" y="758" width="96" height="48" rx="12" fill="#F7F4EF" stroke="#E5E0D8"/>
+  <text x="44" y="788" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#222820">−</text>
+  <text x="72" y="787" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#222820" text-anchor="middle">1</text>
+  <text x="100" y="788" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#A64028">+</text>
+  <rect x="132" y="758" width="234" height="48" rx="12" fill="#A64028"/>
+  <text x="249" y="787" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Add to Cart · $28.00</text>
+</svg>
