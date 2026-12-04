@@ -20,7 +20,7 @@ Welcome to the official repository for **Axlero UI/UX Design Internship (Group 1
 
 - 📄 **[Work Distribution Document (Markdown)](./work-distribution-group-1.md)** — Comprehensive task breakdown, week-by-week ownership, and review compliance guidelines.
 - 📥 **[Work Distribution Document (PDF Download)](./Work_Distribution_Document_Group_1.pdf)** — Official submission-ready PDF for mentor review.
-- 🕒 **[Daily Commit Log (Audit Verification)](./daily-log.md)** — Record of **19 verified commit days** (Mid Review passed; 1 day from 20-day Final Review target).
+- 🕒 **[Daily Commit Log (Audit Verification)](./daily-log.md)** — Record of **21 verified commit days** (Mid Review passed; 20-day Final Review requirement met).
 - 👑 **[Team Lead Governance Log](./lead-progress-log.md)** — Sprint governance, architecture reviews, and sprint logs by Arnav Arya.
 - 📦 **[Asset Export Manifest & Icon Inventory](./design-tokens/asset-export-manifest.md)** — Inventory of 12 SVG icons, 12 exported renders, and JSON/CSS design tokens.
 - 🧪 **[Interactive Prototype QA & Usability Report](./research/prototype-qa-and-usability-testing.md)** — End-to-end verification of 6 clickable flows, scroll pinning, and 3-screen checkout constraints.
@@ -52,8 +52,8 @@ All project deliverables are engineered using the 3-page consolidated architectu
 
 | Project | Figma File Link | Access Level | Structure |
 |:---|:---|:---:|:---|
-| **Axlero - P1 Marketplace (Bazaar)** | [Open Axlero - P1 Marketplace](https://www.figma.com/design/heSsWnpBLEQYwlNRyqAW5t/Axlero---P1-Marketplace?node-id=0-1&t=cUYFj1lIYUfqiZT0-1) | Can View / Edit | **3 Pages:** Foundations (Cover, IA, Personas, Journey Map, Wireframes, Design System, AI Assets), Hi-Fi UI (`Bazaar` 6 consumer + 2 vendor screens), Prototype & Handoff |
-| **gather. (Marketplace App)** | [Open gather. on Figma](https://www.figma.com/design/mzxRxVZF9eTfuu8vupSgu7/Untitled?node-id=2-7&t=B5VtsuspRAc58pje-1) | Can View / Edit | **3 Pages:** Foundations (`gather.` UI Kit), Hi-Fi UI (6 consumer + 2 vendor screens), Prototype & Handoff |
+| **Axlero - P1 Marketplace (Bazaar)** | [Open Axlero - P1 Marketplace](https://www.figma.com/design/heSsWnpBLEQYwlNRyqAW5t/Axlero---P1-Marketplace?node-id=0-1&t=8tHaVHXvUVSIdkUk-1) | Can View / Edit | **3 Pages:** Foundations (Cover, IA, Personas, Journey Map, Wireframes, Design System, AI Assets), Hi-Fi UI (`Bazaar` 6 consumer + 2 vendor screens), Prototype (Consumer + Vendor) & Handoff |
+| **Axlero Project-1 (gather.)** | [Open Axlero Project-1 on Figma](https://www.figma.com/design/mzxRxVZF9eTfuu8vupSgu7/Axlero-Project-1?node-id=0-1&t=PAaLfmxqMk22KWFF-1) | Can View / Edit | **3 Pages:** Foundations (`gather.` UI Kit), Hi-Fi UI (6 consumer + 2 vendor screens), Prototype & Handoff |
 
 ---
 
@@ -85,4 +85,4 @@ gather. Marketplace Figma Workspace
 - **Week 1 (8–15 Nov):** Foundation & Wireframes — **✅ Complete**
 - **Week 2 (16–22 Nov):** Design System & UI Kit — **✅ Complete**
 - **Week 3 (23–29 Nov):** High-Fidelity UI & Mid Review — **✅ Complete**
-- **Week 4 (30 Nov–6 Dec):** Interactive Prototyping & Developer Handoff — **🎯 Active Sprint (19 Commit Days Logged)**
+- **Week 4 (30 Nov–6 Dec):** Interactive Prototyping & Developer Handoff — **🎯 Active Sprint (21 Commit Days Logged)**
