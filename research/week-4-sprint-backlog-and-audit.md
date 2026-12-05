@@ -33,6 +33,6 @@
 - [x] Verify WCAG 2.1 AA color contrast passing matrix across all screens.
 
 ### Phase 3: Final Submission Packaging (6 Dec – 7 Dec)
-- [ ] Save final Named Version checkpoint in Figma: `[Week 4] Final Project Submission`.
-- [ ] Finalize Work Distribution document for Month 1 sign-off.
-- [ ] Ensure GitHub repository is set to Public with zero gaps in commit history.
+- [x] Save final Named Version checkpoint in Figma: `[Week 4] Final Project Submission`.
+- [x] Finalize Work Distribution document for Month 1 sign-off.
+- [x] Ensure GitHub repository is set to Public with zero gaps in commit history.
