@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" fill="none">
+  <rect width="1440" height="900" fill="#F5F5F5"/>
+  <!-- Top Bar -->
+  <rect width="1440" height="72" fill="#FFFFFF" stroke="#E0E0E0"/>
+  <text x="48" y="44" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#212121">Telemedicine Portal (Wireframe)</text>
+  <rect x="1240" y="16" width="152" height="40" rx="8" fill="#E0E0E0"/>
+  <text x="1316" y="41" font-family="Arial, sans-serif" font-size="14" fill="#212121" text-anchor="middle">Help / Call</text>
+
+  <!-- Stepper -->
+  <rect x="120" y="104" width="1200" height="56" rx="8" fill="#FFFFFF" stroke="#E0E0E0"/>
+  <text x="160" y="138" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#212121">1. Select Cardiologist  ➔  2. Pick Date &amp; Time  ➔  3. Symptoms &amp; Confirm</text>
+
+  <!-- Left: Doctor & Calendar Selection -->
+  <rect x="120" y="184" width="740" height="620" rx="12" fill="#FFFFFF" stroke="#E0E0E0"/>
+  <text x="152" y="228" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#212121">Step 2: Choose Date &amp; Time Slot</text>
+  <rect x="152" y="252" width="676" height="88" rx="8" fill="#F5F5F5" stroke="#BDBDBD"/>
+  <circle cx="196" cy="296" r="24" fill="#BDBDBD"/>
+  <text x="236" y="290" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#212121">Dr. Arvind Mehta (Cardiologist · 18 yrs exp)</text>
+  <text x="236" y="314" font-family="Arial, sans-serif" font-size="14" fill="#616161">Next available: Tomorrow, 10:30 AM</text>
+
+  <!-- Large Calendar Grid (48px+ targets) -->
+  <rect x="152" y="364" width="320" height="280" rx="8" fill="#FAFAFA" stroke="#E0E0E0"/>
+  <text x="172" y="396" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#212121">December 2026</text>
+  <rect x="172" y="420" width="56" height="48" rx="6" fill="#E0E0E0"/>
+  <rect x="240" y="420" width="56" height="48" rx="6" fill="#424242"/>
+  <rect x="308" y="420" width="56" height="48" rx="6" fill="#E0E0E0"/>
+  <rect x="376" y="420" width="56" height="48" rx="6" fill="#E0E0E0"/>
+  <text x="268" y="450" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">14</text>
+
+  <!-- Time Slots -->
+  <rect x="496" y="364" width="332" height="280" rx="8" fill="#FAFAFA" stroke="#E0E0E0"/>
+  <text x="516" y="396" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#212121">Available Slots</text>
+  <rect x="516" y="420" width="292" height="48" rx="8" fill="#424242"/>
+  <text x="662" y="450" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">10:30 AM (Selected)</text>
+  <rect x="516" y="484" width="292" height="48" rx="8" fill="#FFFFFF" stroke="#BDBDBD"/>
+  <text x="662" y="514" font-family="Arial, sans-serif" font-size="15" fill="#212121" text-anchor="middle">11:30 AM</text>
+  <rect x="516" y="548" width="292" height="48" rx="8" fill="#FFFFFF" stroke="#BDBDBD"/>
+  <text x="662" y="578" font-family="Arial, sans-serif" font-size="15" fill="#212121" text-anchor="middle">04:00 PM</text>
+
+  <!-- Right: Symptom Input & Confirm -->
+  <rect x="884" y="184" width="436" height="620" rx="12" fill="#FFFFFF" stroke="#E0E0E0"/>
+  <text x="916" y="228" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#212121">Step 3: Symptoms &amp; Confirm</text>
+  <rect x="916" y="256" width="372" height="48" rx="8" fill="#F5F5F5" stroke="#BDBDBD"/>
+  <text x="936" y="286" font-family="Arial, sans-serif" font-size="14" fill="#212121">[x] Routine Heart Checkup</text>
+  <rect x="916" y="320" width="372" height="48" rx="8" fill="#F5F5F5" stroke="#BDBDBD"/>
+  <text x="936" y="350" font-family="Arial, sans-serif" font-size="14" fill="#212121">[ ] Chest Discomfort / BP</text>
+  <rect x="916" y="388" width="372" height="120" rx="8" fill="#FAFAFA" stroke="#BDBDBD"/>
+  <text x="936" y="420" font-family="Arial, sans-serif" font-size="14" fill="#757575">Optional notes for doctor...</text>
+  <rect x="916" y="700" width="372" height="56" rx="10" fill="#212121"/>
+  <text x="1102" y="734" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Confirm Appointment →</text>
+</svg>
