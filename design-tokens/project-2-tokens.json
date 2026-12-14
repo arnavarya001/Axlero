@@ -1,0 +1,34 @@
+{
+  "name": "Axlero Project 2 - Telemedicine Portal Tokens",
+  "version": "1.0.0",
+  "standard": "WCAG 2.1 AA",
+  "grid": { "base": 8, "unit": "px", "minTouchTarget": "48px" },
+  "color": {
+    "brand": {
+      "primary": { "value": "#0F5E78", "contrastOnWhite": "7.2:1" },
+      "secondary": { "value": "#2E7D6B", "contrastOnWhite": "4.9:1" }
+    },
+    "neutral": {
+      "canvas": { "value": "#F4F8FA" },
+      "surface": { "value": "#FFFFFF" },
+      "ink": { "value": "#1A242B", "contrastOnCanvas": "14.1:1" },
+      "muted": { "value": "#4A5A66" },
+      "border": { "value": "#D0DDE3" }
+    },
+    "semantic": {
+      "success": { "value": "#2E7D6B" },
+      "warning": { "value": "#B45309" },
+      "error": { "value": "#B91C1C", "contrastOnWhite": "6.4:1" }
+    }
+  },
+  "typography": {
+    "fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+    "scale": {
+      "h1": { "fontSize": "28px", "lineHeight": "36px", "fontWeight": "700" },
+      "h2": { "fontSize": "22px", "lineHeight": "30px", "fontWeight": "700" },
+      "h3": { "fontSize": "18px", "lineHeight": "26px", "fontWeight": "600" },
+      "body": { "fontSize": "16px", "lineHeight": "24px", "fontWeight": "400" },
+      "caption": { "fontSize": "14px", "lineHeight": "20px", "fontWeight": "500" }
+    }
+  }
+}
