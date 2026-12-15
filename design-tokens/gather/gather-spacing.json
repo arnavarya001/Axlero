@@ -1,0 +1,18 @@
+{
+  "id": "VariableCollectionId:2:27",
+  "name": "Gather spacing",
+  "modes": { "2:0": "Mode 1" },
+  "variableIds": [
+    "VariableID:2:28", "VariableID:2:29", "VariableID:2:30", "VariableID:2:31",
+    "VariableID:2:32", "VariableID:2:33", "VariableID:2:34"
+  ],
+  "variables": [
+    { "id": "VariableID:2:28", "name": "space/4", "description": "", "type": "FLOAT", "valuesByMode": { "2:0": 4 }, "resolvedValuesByMode": { "2:0": { "resolvedValue": 4, "alias": null } }, "scopes": ["ALL_SCOPES"], "hiddenFromPublishing": false, "codeSyntax": {} },
+    { "id": "VariableID:2:29", "name": "space/8", "description": "", "type": "FLOAT", "valuesByMode": { "2:0": 8 }, "resolvedValuesByMode": { "2:0": { "resolvedValue": 8, "alias": null } }, "scopes": ["ALL_SCOPES"], "hiddenFromPublishing": false, "codeSyntax": {} },
+    { "id": "VariableID:2:30", "name": "space/16", "description": "", "type": "FLOAT", "valuesByMode": { "2:0": 16 }, "resolvedValuesByMode": { "2:0": { "resolvedValue": 16, "alias": null } }, "scopes": ["ALL_SCOPES"], "hiddenFromPublishing": false, "codeSyntax": {} },
+    { "id": "VariableID:2:31", "name": "space/24", "description": "", "type": "FLOAT", "valuesByMode": { "2:0": 24 }, "resolvedValuesByMode": { "2:0": { "resolvedValue": 24, "alias": null } }, "scopes": ["ALL_SCOPES"], "hiddenFromPublishing": false, "codeSyntax": {} },
+    { "id": "VariableID:2:32", "name": "space/32", "description": "", "type": "FLOAT", "valuesByMode": { "2:0": 32 }, "resolvedValuesByMode": { "2:0": { "resolvedValue": 32, "alias": null } }, "scopes": ["ALL_SCOPES"], "hiddenFromPublishing": false, "codeSyntax": {} },
+    { "id": "VariableID:2:33", "name": "space/48", "description": "", "type": "FLOAT", "valuesByMode": { "2:0": 48 }, "resolvedValuesByMode": { "2:0": { "resolvedValue": 48, "alias": null } }, "scopes": ["ALL_SCOPES"], "hiddenFromPublishing": false, "codeSyntax": {} },
+    { "id": "VariableID:2:34", "name": "space/64", "description": "", "type": "FLOAT", "valuesByMode": { "2:0": 64 }, "resolvedValuesByMode": { "2:0": { "resolvedValue": 64, "alias": null } }, "scopes": ["ALL_SCOPES"], "hiddenFromPublishing": false, "codeSyntax": {} }
+  ]
+}
