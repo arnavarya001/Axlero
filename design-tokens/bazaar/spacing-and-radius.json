@@ -1,0 +1,21 @@
+{
+  "id": "VariableCollectionId:22:47",
+  "name": "Spacing & Radius",
+  "modes": { "22:2": "Value" },
+  "variableIds": [
+    "VariableID:22:48", "VariableID:22:49", "VariableID:22:50", "VariableID:22:51", "VariableID:22:52",
+    "VariableID:22:53", "VariableID:22:54", "VariableID:22:55", "VariableID:22:56", "VariableID:22:57"
+  ],
+  "variables": [
+    { "id": "VariableID:22:48", "name": "spacing/xs", "description": "", "type": "FLOAT", "valuesByMode": { "22:2": 4 }, "resolvedValuesByMode": { "22:2": { "resolvedValue": 4, "alias": null } }, "scopes": ["WIDTH_HEIGHT", "GAP"], "hiddenFromPublishing": false, "codeSyntax": {} },
+    { "id": "VariableID:22:49", "name": "spacing/sm", "description": "", "type": "FLOAT", "valuesByMode": { "22:2": 8 }, "resolvedValuesByMode": { "22:2": { "resolvedValue": 8, "alias": null } }, "scopes": ["WIDTH_HEIGHT", "GAP"], "hiddenFromPublishing": false, "codeSyntax": {} },
+    { "id": "VariableID:22:50", "name": "spacing/md", "description": "", "type": "FLOAT", "valuesByMode": { "22:2": 16 }, "resolvedValuesByMode": { "22:2": { "resolvedValue": 16, "alias": null } }, "scopes": ["WIDTH_HEIGHT", "GAP"], "hiddenFromPublishing": false, "codeSyntax": {} },
+    { "id": "VariableID:22:51", "name": "spacing/lg", "description": "", "type": "FLOAT", "valuesByMode": { "22:2": 24 }, "resolvedValuesByMode": { "22:2": { "resolvedValue": 24, "alias": null } }, "scopes": ["WIDTH_HEIGHT", "GAP"], "hiddenFromPublishing": false, "codeSyntax": {} },
+    { "id": "VariableID:22:52", "name": "spacing/xl", "description": "", "type": "FLOAT", "valuesByMode": { "22:2": 32 }, "resolvedValuesByMode": { "22:2": { "resolvedValue": 32, "alias": null } }, "scopes": ["WIDTH_HEIGHT", "GAP"], "hiddenFromPublishing": false, "codeSyntax": {} },
+    { "id": "VariableID:22:53", "name": "spacing/2xl", "description": "", "type": "FLOAT", "valuesByMode": { "22:2": 40 }, "resolvedValuesByMode": { "22:2": { "resolvedValue": 40, "alias": null } }, "scopes": ["WIDTH_HEIGHT", "GAP"], "hiddenFromPublishing": false, "codeSyntax": {} },
+    { "id": "VariableID:22:54", "name": "radius/sm", "description": "", "type": "FLOAT", "valuesByMode": { "22:2": 8 }, "resolvedValuesByMode": { "22:2": { "resolvedValue": 8, "alias": null } }, "scopes": ["CORNER_RADIUS"], "hiddenFromPublishing": false, "codeSyntax": {} },
+    { "id": "VariableID:22:55", "name": "radius/md", "description": "", "type": "FLOAT", "valuesByMode": { "22:2": 12 }, "resolvedValuesByMode": { "22:2": { "resolvedValue": 12, "alias": null } }, "scopes": ["CORNER_RADIUS"], "hiddenFromPublishing": false, "codeSyntax": {} },
+    { "id": "VariableID:22:56", "name": "radius/lg", "description": "", "type": "FLOAT", "valuesByMode": { "22:2": 16 }, "resolvedValuesByMode": { "22:2": { "resolvedValue": 16, "alias": null } }, "scopes": ["CORNER_RADIUS"], "hiddenFromPublishing": false, "codeSyntax": {} },
+    { "id": "VariableID:22:57", "name": "radius/full", "description": "", "type": "FLOAT", "valuesByMode": { "22:2": 999 }, "resolvedValuesByMode": { "22:2": { "resolvedValue": 999, "alias": null } }, "scopes": ["CORNER_RADIUS"], "hiddenFromPublishing": false, "codeSyntax": {} }
+  ]
+}
