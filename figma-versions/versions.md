@@ -9,7 +9,8 @@ In accordance with Section 2 of the Axlero PRD (`uiux.pdf`), all design delivera
 | Workspace Role | Project Name | Direct Link | Access Level | Description |
 |:---|:---|:---|:---:|:---|
 | **⭐ Primary Team File** | **Axlero - P1 Marketplace (Bazaar)** | [Open Axlero - P1 Marketplace](https://www.figma.com/design/heSsWnpBLEQYwlNRyqAW5t/Axlero---P1-Marketplace?node-id=0-1&t=cUYFj1lIYUfqiZT0-1) | Can View / Edit | **Complete 3-Page Marketplace File.** Includes Foundations (Cover, IA, Personas, Journey Map, Wireframes, Design System, AI Image Assets), High-Fidelity UI (`Bazaar` 6 consumer + 2 vendor screens), Prototype & Overlay, and Developer Handoff. |
-| **⭐ Companion File** | **gather. (Marketplace App)** | [Open gather. on Figma](https://www.figma.com/design/mzxRxVZF9eTfuu8vupSgu7/Untitled?node-id=2-7&t=B5VtsuspRAc58pje-1) | Can View / Edit | **3-Page Consolidated Architecture.** Terracotta & Canvas design system, 6 consumer screens, 2 vendor screens, prototype, and handoff specs. |
+| **⭐ Companion File** | **Axlero Project-1 (gather.)** | [Open Axlero Project-1 on Figma](https://www.figma.com/design/mzxRxVZF9eTfuu8vupSgu7/Axlero-Project-1?node-id=0-1&t=PAaLfmxqMk22KWFF-1) | Can View / Edit | **3-Page Consolidated Architecture.** Terracotta & Canvas design system, 6 consumer screens, 2 vendor screens, prototype, and handoff specs. |
+| **⭐ Project 2 (Month 2)** | **project 2 (Telemedicine Portal)** | [Open project 2 on Figma](https://www.figma.com/design/D5G1h7oNF8owQG1IB4KaCD/project-2?node-id=3-3&t=nnMEJLtGhIsyZEv9-1) | Can View / Edit | **Complete 3-Page Telemedicine Portal.** Foundations (Cover, Empathy Map, Journey Map, 4 Wireframes, Design System), 20 Hi-Fi web screens (incl. edge cases), Video Call states, and Developer Handoff. |
 
 ---
 

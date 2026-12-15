@@ -54,6 +54,7 @@ All project deliverables are engineered using the 3-page consolidated architectu
 |:---|:---|:---:|:---|
 | **Axlero - P1 Marketplace (Bazaar)** | [Open Axlero - P1 Marketplace](https://www.figma.com/design/heSsWnpBLEQYwlNRyqAW5t/Axlero---P1-Marketplace?node-id=0-1&t=8tHaVHXvUVSIdkUk-1) | Can View / Edit | **3 Pages:** Foundations (Cover, IA, Personas, Journey Map, Wireframes, Design System, AI Assets), Hi-Fi UI (`Bazaar` 6 consumer + 2 vendor screens), Prototype (Consumer + Vendor) & Handoff |
 | **Axlero Project-1 (gather.)** | [Open Axlero Project-1 on Figma](https://www.figma.com/design/mzxRxVZF9eTfuu8vupSgu7/Axlero-Project-1?node-id=0-1&t=PAaLfmxqMk22KWFF-1) | Can View / Edit | **3 Pages:** Foundations (`gather.` UI Kit), Hi-Fi UI (6 consumer + 2 vendor screens), Prototype & Handoff |
+| **project 2 (Telemedicine Portal)** | [Open project 2 on Figma](https://www.figma.com/design/D5G1h7oNF8owQG1IB4KaCD/project-2?node-id=3-3&t=nnMEJLtGhIsyZEv9-1) | Can View / Edit | **3 Pages:** Foundations (Cover, Empathy Map, Journey, 4 Wireframes, Design System), 20 Hi-Fi Web Screens, Video Call States & Developer Handoff |
 
 ---
 
