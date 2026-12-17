@@ -50,7 +50,9 @@ Every single working day must have at least one verified commit to maintain elig
 | **12 Dec 2026** | Sat | **Arnav Arya (Lead)** | `main` | Project 2 Week 1: Video consultation & digital prescription specs | ✅ Logged |
 | **13 Dec 2026** | Sun | **Arnav Arya (Lead)** | `main` | Project 2 Week 1: Grayscale booking engine web wireframe (1440×900) | ✅ Logged |
 | **14 Dec 2026** | Mon | **Arnav Arya (Lead)** | `main` | Project 2 Week 1: WCAG 2.1 AA healthcare design tokens (JSON) | ✅ Logged |
-| **15 Dec 2026** | Tue | **Arnav Arya (Lead)** | `main` | Project 2: Indexed complete 3-page Figma workspace (20 Hi-Fi screens + call states) | ✅ Logged (Today) |
+| **15 Dec 2026** | Tue | **Arnav Arya (Lead)** | `main` | Project 2: Indexed complete 3-page Figma workspace (20 Hi-Fi screens + call states) | ✅ Logged |
+| **16 Dec 2026** | Wed | **Arnav Arya (Lead)** | `main` | Project 2 Week 2: Exported medical SVG icon library (stethoscope, prescription, video-call, calendar) | ✅ Logged |
+| **17 Dec 2026** | Thu | **Arnav Arya (Lead)** | `main` | Project 2 Week 2: Medical UI Kit & nested Auto-Layout component specs | ✅ Logged (Today) |
 
 ---
 
