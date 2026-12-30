@@ -1,0 +1,18 @@
+CareBridge Report Fix — adds the missing 3 View report destinations.
+1. Close the existing prototype preview, return to the CareBridge design.
+2. Extract this ZIP into Downloads.
+3. Figma Desktop menu > Plugins > Development > Import plugin from manifest.
+4. Select manifest.json from CareBridge-Report-Fix. Run CareBridge Report Fix.
+5. Click Add report screens + fix buttons. Wait for Finished successfully.
+6. Close plugin. Open 04–05 · Design System & UI, Play.
+7. Select Test results > View report (Blood panel). Back to test results.
+   Test ECG and Lipid profile in the same way.
+Existing 20 screens and all existing links are preserved. This patch adds 3
+report detail frames and up to 27 new links, giving 23 UI screens in total.
+No real medical test values or clinical advice are included.
+The report screens are SVG artwork and the controls navigate to demo frames.
+If an original link already occupies the intended click region, the patch
+skips it instead of overwriting it. Do not delete existing frames.
+No external network access. Source code verified locally; live testing still
+needed in your Figma Desktop app. Do not rerun the original layout plugin
+after this patch unless you also want to rearrange the original frames.

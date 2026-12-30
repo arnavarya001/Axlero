@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1750" viewBox="0 0 1440 1750" role="img" aria-label="CareBridge Medical UI Kit"><title>CareBridge Medical UI Kit</title>
+<rect x="0" y="0" width="1440" height="1750" rx="0" fill="#F3F7F8"/>
+<rect x="0" y="0" width="1440" height="164" rx="0" fill="#173B4A"/>
+<rect x="48" y="39" width="56" height="56" rx="12" fill="#12665E"/>
+<rect x="71.52" y="50.2" width="8.96" height="33.6" rx="2" fill="#FFFFFF"/>
+<rect x="59.2" y="62.52" width="33.6" height="8.96" rx="2" fill="#FFFFFF"/>
+<text x="122" y="72" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="700" fill="#FFFFFF" text-anchor="start">CareBridge medical UI kit</text>
+<text x="122" y="112" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="400" fill="#E0F1EE" text-anchor="start">Local design foundations · accessible interface concept</text>
+<text x="48" y="216" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700" fill="#172C39" text-anchor="start">01 · Semantic color palette</text>
+<text x="48" y="242" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#4F626D" text-anchor="start">Use consistent colors, including explicit text labels for statuses.</text>
+<rect x="48" y="271" width="157" height="130" rx="12" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="60" y="283" width="133" height="62" rx="9" fill="#12665E"/>
+<text x="60" y="370" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#172C39" text-anchor="start">Primary</text>
+<text x="60" y="390" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#4F626D" text-anchor="start">#12665E</text>
+<rect x="217" y="271" width="157" height="130" rx="12" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="229" y="283" width="133" height="62" rx="9" fill="#173B4A"/>
+<text x="229" y="370" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#172C39" text-anchor="start">Deep blue</text>
+<text x="229" y="390" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#4F626D" text-anchor="start">#173B4A</text>
+<rect x="386" y="271" width="157" height="130" rx="12" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="398" y="283" width="133" height="62" rx="9" fill="#172C39"/>
+<text x="398" y="370" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#172C39" text-anchor="start">Text</text>
+<text x="398" y="390" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#4F626D" text-anchor="start">#172C39</text>
+<rect x="555" y="271" width="157" height="130" rx="12" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="567" y="283" width="133" height="62" rx="9" fill="#4F626D"/>
+<text x="567" y="370" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#172C39" text-anchor="start">Secondary text</text>
+<text x="567" y="390" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#4F626D" text-anchor="start">#4F626D</text>
+<rect x="724" y="271" width="157" height="130" rx="12" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="736" y="283" width="133" height="62" rx="9" fill="#F3F7F8" stroke="#CBD9DD" stroke-width="1"/>
+<text x="736" y="370" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#172C39" text-anchor="start">Canvas</text>
+<text x="736" y="390" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#4F626D" text-anchor="start">#F3F7F8</text>
+<rect x="893" y="271" width="157" height="130" rx="12" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="905" y="283" width="133" height="62" rx="9" fill="#E0F1EE"/>
+<text x="905" y="370" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#172C39" text-anchor="start">Soft teal</text>
+<text x="905" y="390" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#4F626D" text-anchor="start">#E0F1EE</text>
+<rect x="1062" y="271" width="157" height="130" rx="12" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="1074" y="283" width="133" height="62" rx="9" fill="#82510B"/>
+<text x="1074" y="370" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#172C39" text-anchor="start">Warning</text>
+<text x="1074" y="390" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#4F626D" text-anchor="start">#82510B</text>
+<rect x="1231" y="271" width="157" height="130" rx="12" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="1243" y="283" width="133" height="62" rx="9" fill="#A52B36"/>
+<text x="1243" y="370" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#172C39" text-anchor="start">Critical</text>
+<text x="1243" y="390" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#4F626D" text-anchor="start">#A52B36</text>
+<text x="48" y="464" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700" fill="#172C39" text-anchor="start">02 · Typography &amp; spacing</text>
+<rect x="48" y="496" width="1344" height="224" rx="16" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<text x="72" y="550" font-family="Inter, Arial, sans-serif" font-size="48" font-weight="700" fill="#172C39" text-anchor="start">Display 48 / Bold</text>
+<text x="72" y="602" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="700" fill="#172C39" text-anchor="start">Heading 32 / Bold</text>
+<text x="72" y="646" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600" fill="#172C39" text-anchor="start">Section 24 / Semibold</text>
+<text x="72" y="682" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#172C39" text-anchor="start">Body 16 / Regular · Clearly readable patient guidance.</text>
+<text x="790" y="543" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="600" fill="#172C39" text-anchor="start">8-point spacing system</text>
+<rect x="792" y="573" width="4" height="48" rx="4" fill="#12665E"/>
+<text x="792" y="646" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#4F626D" text-anchor="start">4 px</text>
+<rect x="868" y="573" width="8" height="48" rx="4" fill="#12665E"/>
+<text x="868" y="646" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#4F626D" text-anchor="start">8 px</text>
+<rect x="944" y="573" width="12" height="48" rx="4" fill="#12665E"/>
+<text x="944" y="646" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#4F626D" text-anchor="start">12 px</text>
+<rect x="1020" y="573" width="16" height="48" rx="4" fill="#12665E"/>
+<text x="1020" y="646" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#4F626D" text-anchor="start">16 px</text>
+<rect x="1096" y="573" width="24" height="48" rx="4" fill="#12665E"/>
+<text x="1096" y="646" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#4F626D" text-anchor="start">24 px</text>
+<rect x="1172" y="573" width="32" height="48" rx="4" fill="#12665E"/>
+<text x="1172" y="646" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#4F626D" text-anchor="start">32 px</text>
+<rect x="1248" y="573" width="48" height="48" rx="4" fill="#12665E"/>
+<text x="1248" y="646" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" fill="#4F626D" text-anchor="start">48 px</text>
+<text x="790" y="681" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#4F626D" text-anchor="start">Control target: 48–52 px · Radii: 8, 12, 16 px</text>
+<text x="48" y="776" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700" fill="#172C39" text-anchor="start">03 · Interactive controls</text>
+<rect x="48" y="809" width="1344" height="206" rx="16" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<text x="72" y="850" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#4F626D" text-anchor="start">Primary</text>
+<g id="button-Continue" aria-label="button Continue">
+<rect x="72" y="866" width="300" height="52" rx="10" fill="#12665E"/>
+<text x="222.0" y="898.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Continue</text>
+</g>
+<text x="398" y="850" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#4F626D" text-anchor="start">Secondary</text>
+<g id="button-Continue" aria-label="button Continue">
+<rect x="398" y="866" width="300" height="52" rx="10" fill="#FFFFFF" stroke="#12665E" stroke-width="1"/>
+<text x="548.0" y="898.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#12665E" text-anchor="middle">Continue</text>
+</g>
+<text x="724" y="850" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#4F626D" text-anchor="start">Disabled</text>
+<g id="button-Continue" aria-label="button Continue">
+<rect x="724" y="866" width="300" height="52" rx="10" fill="#E1E8EA"/>
+<text x="874.0" y="898.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#4F626D" text-anchor="middle">Continue</text>
+</g>
+<text x="1050" y="850" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#4F626D" text-anchor="start">Critical</text>
+<g id="button-End-call" aria-label="button End call">
+<rect x="1050" y="866" width="300" height="52" rx="10" fill="#A52B36"/>
+<text x="1200.0" y="898.0" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">End call</text>
+</g>
+<text x="72" y="967" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#4F626D" text-anchor="start">Button height: 52 px · Visible focus outline and keyboard order must be implemented in production.</text>
+<rect x="48" y="1035" width="1344" height="154" rx="16" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<text x="72" y="1071" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#172C39" text-anchor="start">Default field</text>
+<rect x="72" y="1082" width="412" height="54" rx="9" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1.4"/>
+<text x="88" y="1115" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#172C39" text-anchor="start">Describe your concern</text>
+<text x="514" y="1071" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#172C39" text-anchor="start">Focus field</text>
+<rect x="514" y="1082" width="412" height="54" rx="9" fill="#FFFFFF" stroke="#12665E" stroke-width="2"/>
+<text x="530" y="1115" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#172C39" text-anchor="start">Describe your concern</text>
+<text x="956" y="1071" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#172C39" text-anchor="start">Error field</text>
+<rect x="956" y="1082" width="412" height="54" rx="9" fill="#FFFFFF" stroke="#A52B36" stroke-width="1.4"/>
+<text x="972" y="1115" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#172C39" text-anchor="start">Required field missing</text>
+<text x="956" y="1156" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#A52B36" text-anchor="start">Please correct the field.</text>
+<text x="48" y="1240" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700" fill="#172C39" text-anchor="start">04 · Medical components &amp; iconography</text>
+<rect x="48" y="1268" width="548" height="194" rx="14" fill="#FFFFFF" stroke="#12665E" stroke-width="1"/>
+<circle cx="104.0" cy="1323.0" r="32.0" fill="#E0F1EE"/>
+<text x="104.0" y="1329.08" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="700" fill="#12665E" text-anchor="middle">RM</text>
+<text x="154" y="1315" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="700" fill="#172C39" text-anchor="start">Dr. Riya Mehta</text>
+<text x="154" y="1341" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#4F626D" text-anchor="start">Cardiologist · 12 years</text>
+<line x1="72" y1="1373" x2="572" y2="1373" stroke="#CBD9DD" stroke-width="1" stroke-linecap="round"/>
+<g transform="translate(72 1390) scale(0.9166666666666666)" fill="none" stroke="#4F626D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 5h14a2 2 0 0 1 2 2v13H3V7a2 2 0 0 1 2-2ZM7 3v4m10-4v4M3 10h18M8 15h3m3 0h3"/>
+</g>
+<text x="105" y="1407" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500" fill="#4F626D" text-anchor="start">Tomorrow · 10:30 AM</text>
+<rect x="72" y="1423" width="78.94" height="30" rx="15.0" fill="#E0F1EE"/>
+<text x="111.46875" y="1442.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#12665E" text-anchor="middle">Available</text>
+<circle cx="566" cy="1306" r="12" fill="#12665E" stroke="#12665E" stroke-width="1.5"/>
+<g transform="translate(557 1297) scale(0.75)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 12l4 4L19 6"/>
+</g>
+<rect x="48" y="1480" width="548" height="210" rx="16" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="72" y="1509" width="42" height="42" rx="10" fill="#E0F1EE"/>
+<g transform="translate(82 1519) scale(0.9166666666666666)" fill="none" stroke="#12665E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 3v7a5 5 0 0 0 10 0V3M2 3h4m6 0h4M9 15v2a4 4 0 0 0 8 0v-2m3-4a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
+</g>
+<text x="122" y="1536" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#172C39" text-anchor="start">Doctor</text>
+<rect x="246" y="1509" width="42" height="42" rx="10" fill="#E0F1EE"/>
+<g transform="translate(256 1519) scale(0.9166666666666666)" fill="none" stroke="#12665E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 3h10l4 4v14H6zM16 3v5h4M9 12h7m-7 4h5M9 19l5-5"/>
+</g>
+<text x="296" y="1536" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#172C39" text-anchor="start">Prescription</text>
+<rect x="420" y="1509" width="42" height="42" rx="10" fill="#E0F1EE"/>
+<g transform="translate(430 1519) scale(0.9166666666666666)" fill="none" stroke="#12665E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 6h13v12H3zM16 10l5-3v10l-5-3"/>
+</g>
+<text x="470" y="1536" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#172C39" text-anchor="start">Video call</text>
+<rect x="72" y="1597" width="42" height="42" rx="10" fill="#E0F1EE"/>
+<g transform="translate(82 1607) scale(0.9166666666666666)" fill="none" stroke="#12665E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 5h14a2 2 0 0 1 2 2v13H3V7a2 2 0 0 1 2-2ZM7 3v4m10-4v4M3 10h18M8 15h3m3 0h3"/>
+</g>
+<text x="122" y="1624" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#172C39" text-anchor="start">Appointment</text>
+<rect x="246" y="1597" width="42" height="42" rx="10" fill="#E0F1EE"/>
+<g transform="translate(256 1607) scale(0.9166666666666666)" fill="none" stroke="#12665E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0zM5 11v1a7 7 0 0 0 14 0v-1m-7 8v3m-4 0h8"/>
+</g>
+<text x="296" y="1624" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#172C39" text-anchor="start">Microphone</text>
+<rect x="420" y="1597" width="42" height="42" rx="10" fill="#E0F1EE"/>
+<g transform="translate(430 1607) scale(0.9166666666666666)" fill="none" stroke="#12665E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 4h18v13H9l-6 4zM7 9h10m-10 4h7"/>
+</g>
+<text x="470" y="1624" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#172C39" text-anchor="start">Chat</text>
+<rect x="616" y="1268" width="776" height="422" rx="16" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<text x="640" y="1320" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700" fill="#172C39" text-anchor="start">January 2027</text>
+<g transform="translate(1028 1298) scale(1.0)" fill="none" stroke="#12665E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M14 5l-7 7 7 7"/>
+</g>
+<g transform="translate(1073 1298) scale(1.0)" fill="none" stroke="#12665E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 5l7 7-7 7"/>
+</g>
+<text x="673.1428571428571" y="1365" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#4F626D" text-anchor="middle">Mon</text>
+<text x="739.4285714285714" y="1365" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#4F626D" text-anchor="middle">Tue</text>
+<text x="805.7142857142857" y="1365" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#4F626D" text-anchor="middle">Wed</text>
+<text x="872.0" y="1365" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#4F626D" text-anchor="middle">Thu</text>
+<text x="938.2857142857142" y="1365" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#4F626D" text-anchor="middle">Fri</text>
+<text x="1004.5714285714286" y="1365" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#4F626D" text-anchor="middle">Sat</text>
+<text x="1070.857142857143" y="1365" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#4F626D" text-anchor="middle">Sun</text>
+<text x="938.2857142857142" y="1404" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#4F626D" text-anchor="middle">1</text>
+<text x="1004.5714285714286" y="1404" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#4F626D" text-anchor="middle">2</text>
+<text x="1070.857142857143" y="1404" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#4F626D" text-anchor="middle">3</text>
+<text x="673.1428571428571" y="1458" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#4F626D" text-anchor="middle">4</text>
+<text x="739.4285714285714" y="1458" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#4F626D" text-anchor="middle">5</text>
+<text x="805.7142857142857" y="1458" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#4F626D" text-anchor="middle">6</text>
+<text x="872.0" y="1458" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#4F626D" text-anchor="middle">7</text>
+<rect x="915.29" y="1431" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="938.2857142857142" y="1458" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">8</text>
+<rect x="981.57" y="1431" width="46" height="46" rx="12" fill="#12665E"/>
+<text x="1004.5714285714286" y="1458" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">9</text>
+<rect x="1047.86" y="1431" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="1070.857142857143" y="1458" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">10</text>
+<rect x="650.14" y="1485" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="673.1428571428571" y="1512" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">11</text>
+<rect x="716.43" y="1485" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="739.4285714285714" y="1512" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">12</text>
+<rect x="782.71" y="1485" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="805.7142857142857" y="1512" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">13</text>
+<rect x="849.0" y="1485" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="872.0" y="1512" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">14</text>
+<rect x="915.29" y="1485" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="938.2857142857142" y="1512" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">15</text>
+<rect x="981.57" y="1485" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="1004.5714285714286" y="1512" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">16</text>
+<rect x="1047.86" y="1485" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="1070.857142857143" y="1512" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">17</text>
+<rect x="650.14" y="1539" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="673.1428571428571" y="1566" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">18</text>
+<rect x="716.43" y="1539" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="739.4285714285714" y="1566" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">19</text>
+<rect x="782.71" y="1539" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="805.7142857142857" y="1566" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">20</text>
+<rect x="849.0" y="1539" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="872.0" y="1566" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">21</text>
+<rect x="915.29" y="1539" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="938.2857142857142" y="1566" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">22</text>
+<rect x="981.57" y="1539" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="1004.5714285714286" y="1566" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">23</text>
+<rect x="1047.86" y="1539" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="1070.857142857143" y="1566" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">24</text>
+<rect x="650.14" y="1593" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="673.1428571428571" y="1620" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">25</text>
+<rect x="716.43" y="1593" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="739.4285714285714" y="1620" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">26</text>
+<rect x="782.71" y="1593" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="805.7142857142857" y="1620" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">27</text>
+<rect x="849.0" y="1593" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="872.0" y="1620" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">28</text>
+<rect x="915.29" y="1593" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="938.2857142857142" y="1620" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">29</text>
+<rect x="981.57" y="1593" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="1004.5714285714286" y="1620" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">30</text>
+<rect x="1047.86" y="1593" width="46" height="46" rx="12" fill="#F8FAFB" stroke="#CBD9DD" stroke-width="1"/>
+<text x="1070.857142857143" y="1620" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172C39" text-anchor="middle">31</text>
+<text x="1150" y="1320" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="600" fill="#172C39" text-anchor="start">Time slots</text>
+<rect x="1150" y="1350" width="210" height="46" rx="23.0" fill="#F8FAFB"/>
+<text x="1255.0" y="1377.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#172C39" text-anchor="middle">9:00 AM</text>
+<rect x="1150" y="1415" width="210" height="46" rx="23.0" fill="#12665E"/>
+<text x="1255.0" y="1442.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">10:30 AM</text>
+<rect x="1150" y="1480" width="210" height="46" rx="23.0" fill="#F8FAFB"/>
+<text x="1255.0" y="1507.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#172C39" text-anchor="middle">2:00 PM</text>
+<text x="1150" y="1572" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#4F626D" text-anchor="start">Selected day: 9 Jan</text>
+</svg>

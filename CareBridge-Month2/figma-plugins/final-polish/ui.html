@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+*{box-sizing:border-box}body{margin:0;font:13px/1.55 Inter,Arial,sans-serif;background:#f3f7f8;color:#172c39}main{padding:20px}header{display:flex;align-items:center;gap:12px} .mark{background:#12665e;color:#fff;font-size:27px;font-weight:bold;border-radius:10px;padding:1px 10px} h1{font-size:21px;margin:0;line-height:1.25}h2{font-size:15px;margin:0 0 8px} p{margin:8px 0}small,.sub{color:#4f626d}.panel{background:white;border:1px solid #cbd9dd;border-radius:12px;padding:14px;margin:14px 0} .counts{display:flex;gap:8px}.counts div{flex:1;background:white;border:1px solid #cbd9dd;border-radius:10px;padding:10px}.counts b{display:block;font-size:22px}.counts span{font-size:11px;color:#4f626d}.status{padding:12px;border-radius:8px;background:#e0f1ee;color:#124e48;white-space:pre-wrap;overflow-wrap:anywhere} .bad{background:#fce9eb;color:#a52b36}label{display:flex;gap:9px;align-items:flex-start;margin:12px 0}input{margin-top:5px;accent-color:#12665e}button{border:1px solid #cbd9dd;border-radius:8px;padding:12px;background:#fff;color:#172c39;font-weight:600;font-size:13px;cursor:pointer;min-height:44px}button.primary{background:#12665e;color:white;border-color:#12665e;width:100%;font-size:15px}button:disabled{opacity:.52;cursor:default}.actions{display:flex;gap:8px;margin-top:8px}.actions button{flex:1}pre{font:11px/1.5 monospace;white-space:pre-wrap;overflow-wrap:anywhere;max-height:170px;overflow:auto}details{margin-top:10px}ul{margin:6px 0;padding-left:20px}
+</style>
+</head>
+<body><main>
+<header><div class="mark">+</div><div><h1>CareBridge Final Polish</h1><div class="sub">Axlero · Month 2</div></div></header>
+<div class="panel"><h2>Original project only</h2><div>Keep <b>CareBridge – Month 2 | Axlero Group 1</b> open. Do not run this in your Personal Backup.</div></div>
+<div class="counts"><div><b id="screens">–</b><span>App screens</span></div><div><b id="links">–</b><span>Click links</span></div><div><b id="reach">–</b><span>Reachable</span></div></div>
+<div class="panel"><h2>Final improvements</h2><ul><li>3 missing error / empty-state screens</li><li>Native component variants and Auto Layout examples</li><li>Reusable tokens and prototype audit</li></ul>
+<label><input id="adopt" type="checkbox" checked><span>Integrate native buttons only when the original geometry and text match. Original layers remain recoverable.</span></label>
+<div id="status" class="status" role="status">Scanning current file. No changes yet.</div>
+<details id="details" hidden><summary>Technical audit</summary><pre id="report"></pre><button id="copy">Copy audit JSON</button></details>
+</div>
+<button class="primary" id="run" disabled>Finish project</button>
+<div class="actions"><button id="scan" disabled>Scan again</button><button id="close">Close</button></div>
+<button id="version" style="width:100%;margin-top:8px" hidden>Save current named version</button>
+<p><small>Manual accessibility checks and real user testing remain. This is a design prototype, not a live medical application.</small></p>
+</main>
+<script>
+const el=id=>document.getElementById(id);let busy=true,ready=false,finished=false,last=null;
+const send=(type,extra={})=>parent.postMessage({pluginMessage:{type,...extra}},'*');
+function enabled(){el('run').disabled=busy||!ready||finished;el('scan').disabled=busy;el('close').disabled=busy;el('version').disabled=busy;el('adopt').disabled=busy||finished}
+function setStatus(msg,bad=false){el('status').textContent=msg;el('status').classList.toggle('bad',bad)}
+function counts(r){el('screens').textContent=r.screens;el('links').textContent=r.links;el('reach').textContent=r.reachable}
+function showReport(r){last=r;el('report').textContent=JSON.stringify(r,null,2);el('details').hidden=false}
+el('run').onclick=()=>{busy=true;enabled();send('run',{adopt:el('adopt').checked})};
+el('scan').onclick=()=>{busy=true;enabled();send('scan')};
+el('close').onclick=()=>send('close');
+el('version').onclick=()=>{busy=true;enabled();send('version')};
+el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(JSON.stringify(last,null,2));setStatus('Audit copied.')}catch(_){el('report').focus();setStatus('Select and copy the audit text above manually.')}};
+window.onmessage=e=>{const m=e.data.pluginMessage;if(!m)return;if(m.type==='busy'){busy=true;enabled()}if(m.type==='idle'){busy=false;enabled()}if(m.type==='status')setStatus(m.message);if(m.type==='error'){ready=false;setStatus('Stopped: '+m.message+'\nDo not rerun after a partial error. Send a screenshot first.',true)}if(m.type==='scan'){ready=true;counts(m.report);showReport(m.report);setStatus('Ready. Existing screens: '+m.report.screens+'. Existing click links: '+m.report.links+'. Click Finish project.')}if(m.type==='done'){finished=true;ready=false;const r=m.report;counts(r.audit);showReport(r);el('version').hidden=false;setStatus('Finished. '+r.edgeScreens+' new screens. '+r.newLinks+' new links. '+r.adoptedButtons+' native buttons integrated. '+r.audit.reachable+'/'+r.audit.screens+' screens reachable. Review any audit warnings before sharing.')}if(m.type==='version'){setStatus(m.message);el('version').hidden=true}enabled()};
+enabled();send('scan');
+</script></body></html>

@@ -1,0 +1,31 @@
+CAREBRIDGE FINAL POLISH — WINDOWS / FIGMA DESKTOP
+
+1. Save and extract the ZIP completely. Do not open manifest.json from inside the ZIP.
+2. In Figma Desktop open the ORIGINAL "CareBridge – Month 2 | Axlero Group 1"
+   (file ID jvgWsWTPXvlxwqhKFkyjUb), NOT CareBridge – Personal Backup.
+3. Figma menu > Plugins > Development > Import plugin from manifest...
+4. Choose CareBridge-Final-Polish/manifest.json.
+5. Run "CareBridge Final Polish" from Plugins > Development.
+6. The plugin scans before editing. Confirm the 23 existing screens and their
+   original interactions. Press Finish project once.
+7. Wait for the Finished message. Review the audit and screenshot it.
+   If the plugin stops with an error, do NOT repeat it blindly: send the screenshot.
+8. Test the prototype again: reach the three new states via the new Demo buttons
+   on My appointments, Review booking and Waiting room, then return.
+9. Optional: after review, use Save current named version. This saves a real
+   current checkpoint, not fabricated prior weeks.
+
+Safety: the plugin is local and has no network access. It never deletes the
+original screens, edits sharing permissions, or changes the Personal Backup.
+Where a matching button can be adopted, it hides the original artwork and adds
+a native instance. Nonmatching buttons remain unchanged. Transparent existing
+navigation hotspots are preserved. Use Figma's undo/version history if required.
+
+Scope: the existing 23 screens remain 1440 x 900 fixed designs. New edge-state
+screens and the reusable component kit use Auto Layout. This is not a full
+responsive redesign. Some controls in the original demo may not be implemented.
+The project is a clickable design prototype, not a real clinical service.
+
+The actual Figma execution has not been verified. Offline syntax, basic mock
+navigation graph and palette contrast samples passed. Run in your Figma first.
+See handoff/README.md and handoff/QA-CHECKLIST.md for outstanding real tests.

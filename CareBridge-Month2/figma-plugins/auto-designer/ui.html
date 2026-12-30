@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:18px;font:13px/1.5 Inter,Arial,sans-serif;background:var(--figma-color-bg,#fff);color:var(--figma-color-text,#172c39)}
+h1{font-size:19px;margin:0 0 4px;letter-spacing:-.4px}
+small,p{color:var(--figma-color-text-secondary,#4f626d)}
+header{display:flex;gap:10px;align-items:center;margin-bottom:17px}
+.mark{width:38px;height:38px;border-radius:10px;background:#12665e;color:#fff;display:grid;place-items:center;font-size:28px;font-weight:bold;flex:none}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:12px 0}
+.stat{border:1px solid var(--figma-color-border,#cbd9dd);border-radius:8px;padding:9px;min-width:0}
+.stat strong{font-size:20px;display:block;color:var(--figma-color-text,#173b4a)}
+.stat span{font-size:11px;color:var(--figma-color-text-secondary,#4f626d)}
+#status{padding:11px;border-radius:8px;background:var(--figma-color-bg-secondary,#f0f6f6);min-height:54px;white-space:pre-wrap;overflow-wrap:anywhere}
+#details{white-space:pre-wrap;overflow-wrap:anywhere;max-height:150px;overflow:auto;margin:8px 0;font-size:11px;color:var(--figma-color-text-secondary,#4f626d)}
+button{font:inherit;font-weight:600;cursor:pointer;border:1px solid var(--figma-color-border,#cbd9dd);border-radius:8px;padding:10px;background:var(--figma-color-bg,#fff);color:var(--figma-color-text,#172c39)}
+button:disabled{opacity:.45;cursor:default}
+#run{background:#12665e;color:white;border-color:#12665e;width:100%;margin-top:8px}
+.actions{display:flex;gap:8px;margin-top:8px}
+.actions button{flex:1}
+.note{font-size:11px;margin-top:14px}
+</style>
+</head>
+<body>
+<header><div class="mark" aria-hidden="true">+</div><div><h1>CareBridge Auto Designer</h1><small>Axlero · Month 2</small></div></header>
+<div class="stats">
+ <div class="stat"><strong id="screens">—</strong><span>Screens / 20</span></div>
+ <div class="stat"><strong id="kit">—</strong><span>UI Kit / 1</span></div>
+ <div class="stat"><strong id="boards">—</strong><span>Handoff / 2</span></div>
+</div>
+<div id="status" role="status" aria-live="polite">Scanning the two CareBridge pages…</div>
+<div id="details"></div>
+<button id="run" disabled>Arrange + connect + add handoff</button>
+<div class="actions"><button id="scan" disabled>Scan again</button><button id="close">Close</button></div>
+<p class="note">Works only with the existing CareBridge page names. Reuses imported frames; imports missing original SVGs; preserves other artwork. Prototype is a visual demo, not a live medical app.</p>
+<script>
+const $=id=>document.getElementById(id);
+let allowed=false,running=false;
+function send(type){parent.postMessage({pluginMessage:{type}},'*');}
+function buttons(){ $('run').disabled=running||!allowed;$('scan').disabled=running;$('close').disabled=running; }
+$('run').onclick=()=>{allowed=false;running=true;buttons();send('build');};
+$('scan').onclick=()=>{allowed=false;running=true;buttons();send('scan');};
+$('close').onclick=()=>send('close');
+window.onmessage=e=>{
+ const m=e.data.pluginMessage;if(!m)return;
+ if(m.type==='busy'){running=true;buttons();}
+ if(m.type==='progress'){$('status').textContent=m.message;}
+ if(m.type==='scan'){
+  const s=m.summary;
+  $('screens').textContent=s.screens;$('kit').textContent=s.kit?1:0;$('boards').textContent=s.boards;
+  allowed=s.problems.length===0;
+  $('status').textContent=allowed?'Ready. Existing frames will be reused. '+s.missing.length+' missing asset(s) will be imported. '+s.plannedLinks+' click links planned.':'Please resolve the following before running. No edits made.';
+  $('details').textContent=[...s.problems,...s.missing.map(x=>'Will import: '+x)].join('\n');
+ }
+ if(m.type==='done'){
+  const r=m.report;
+  $('screens').textContent='20';$('kit').textContent='1';$('boards').textContent='2';
+  $('status').textContent=(r.skipped||r.issues.length?'Finished with review needed. ':'Finished. ')+r.arranged+' assets arranged; '+r.imported+' imported; '+r.added+' new and '+r.kept+' existing links; '+r.skipped+' skipped.';
+  $('details').textContent='Dashboard flow: '+(r.flow?'ready':'set manually')+'\n'+r.issues.join('\n');
+  allowed=false;
+ }
+ if(m.type==='error'){
+  $('status').textContent=m.duringBuild?'Stopped. Some edits may have completed; inspect the canvas before retrying.':'Scan stopped. No edits made.';
+  $('details').textContent=m.message;allowed=false;
+ }
+ if(m.type==='idle'){running=false;buttons();}
+};
+// Start only after the plugin message listener has been installed.
+send("scan");
+</script>
+</body>
+</html>

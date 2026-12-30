@@ -1,0 +1,95 @@
+{
+  "source": "User-provided CareBridge Final Polish plugin audit, 2026-12-30; not an independent live Figma verification.",
+  "boundPaintLayers": 1936,
+  "paintWarnings": 0,
+  "adoptedButtons": 81,
+  "existingInstances": 0,
+  "unmatchedButtons": 0,
+  "skippedScreens": [],
+  "integratedMasters": 26,
+  "edgeScreens": 3,
+  "newLinks": 27,
+  "notes": [],
+  "foundation": {
+    "tokens": 32,
+    "styles": 5
+  },
+  "library": {
+    "newSets": 6,
+    "newComponents": 25,
+    "alreadyPresent": false
+  },
+  "styledText": 74,
+  "styleWarnings": 0,
+  "audit": {
+    "screens": 26,
+    "links": 191,
+    "invalidTargets": [],
+    "reachable": 26,
+    "unreachable": [],
+    "smallInteractiveTargets": 0,
+    "textLayersBelow16": 403,
+    "instances": 90,
+    "autoLayoutNodes": 102,
+    "contrast": [
+      {
+        "foreground": "surface/white",
+        "background": "brand/primary",
+        "ratio": 6.8,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "foreground": "text/primary",
+        "background": "surface/canvas",
+        "ratio": 13.37,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "foreground": "text/secondary",
+        "background": "surface/white",
+        "ratio": 6.36,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "foreground": "brand/primary",
+        "background": "surface/teal",
+        "ratio": 5.82,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "foreground": "state/error",
+        "background": "state/error-bg",
+        "ratio": 6,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "foreground": "state/warning",
+        "background": "state/warning-bg",
+        "ratio": 5.97,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "foreground": "brand/deep",
+        "background": "surface/info",
+        "ratio": 10.24,
+        "threshold": 4.5,
+        "pass": true
+      },
+      {
+        "foreground": "border/strong",
+        "background": "surface/white",
+        "ratio": 3.77,
+        "threshold": 3,
+        "pass": true
+      }
+    ]
+  },
+  "font": "Inter",
+  "handoff": "Added current final-polish board"
+}

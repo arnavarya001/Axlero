@@ -1,0 +1,24 @@
+const assert=require("node:assert/strict"),vm=require("node:vm"),fs=require("node:fs"),path=require("node:path");
+const root=path.resolve(__dirname,".."),ctx=vm.createContext({console,figma:{showUI(){},ui:{}},__html__:""});
+vm.runInContext(fs.readFileSync(path.join(root,"code.js"),"utf8"),ctx);
+const evaluate=s=>vm.runInContext(s,ctx);
+const report=evaluate('paletteCheck()');assert.equal(report.length,8);assert(report.every(r=>r.pass));
+assert.equal(evaluate('SCREEN_NAMES.length'),26);
+assert.equal(evaluate('EDGE.length'),3);
+assert(evaluate('EDGE.every(e=>e.i>=24&&e.source<=23&&e.target<=23&&e.backTarget<=23)'));
+assert(evaluate('Object.values(BUTTON_MATCHES).flat().every(b=>b.x>=0&&b.y>=0&&b.x+b.w<=1440&&b.y+b.h<=900&&b.w>0&&b.h>0)'));
+assert.equal(evaluate('all({type:"RECTANGLE"}).length'),1);
+assert.equal(evaluate('[...visibleTree({visible:true,children:[{visible:false,children:[{visible:true}]}]})].length'),1);
+assert(evaluate('norm("04–05 · Design System & UI")==="0405designsystemui"'));
+const audit=evaluate(`(()=>{let f={};for(let i=1;i<=26;i++){let n={id:"f"+i,name:screenName(i),type:"FRAME",visible:true,width:1440,height:900,children:[],layoutMode:"NONE"};f[i]=n;if(i<26)n.children.push({id:"n"+i,name:"Next",visible:true,width:80,height:44,reactions:[{actions:[{type:"NODE",navigation:"NAVIGATE",destinationId:"f"+(i+1)}]}]});}f[1].children.push({visible:false,children:[{visible:true,reactions:[{actions:[{type:"NODE",navigation:"NAVIGATE",destinationId:"broken"}]}]}]});return audit(f)})()`);
+assert.equal(audit.screens,26);assert.equal(audit.reachable,26);assert.equal(audit.links,25);assert.equal(audit.invalidTargets.length,0);
+const manifest=JSON.parse(fs.readFileSync(path.join(root,"manifest.json"),"utf8"));assert.equal(manifest.main,"code.js");assert.equal(manifest.ui,"ui.html");assert(fs.existsSync(path.join(root,manifest.ui)));
+const ui=fs.readFileSync(path.join(root,"ui.html"),"utf8");new vm.Script(ui.match(/<script>([\s\S]*?)<\/script>/)[1]);
+const tokens=evaluate('({colors:PALETTE,spacing:SPACING,radius:RADII})');
+const icons=evaluate('ICONS');
+fs.writeFileSync(path.join(root,"handoff","tokens.json"),JSON.stringify(tokens,null,2)+"\n");
+const css=[':root {',...Object.entries(tokens.colors).map(([k,v])=>'  --cb-'+k.replaceAll('/','-')+': '+v+';'),...tokens.spacing.map(x=>'  --cb-spacing-'+x+': '+x+'px;'),...tokens.radius.map(x=>'  --cb-radius-'+x+': '+x+'px;'),'}',''].join('\n');fs.writeFileSync(path.join(root,"handoff","tokens.css"),css);
+for(const [name,svg] of Object.entries(icons)){assert(/^[a-zA-Z0-9_-]+$/.test(name)); fs.writeFileSync(path.join(root,"handoff","icons",name+".svg"),svg)}
+fs.writeFileSync(path.join(root,"handoff","contrast-samples.json"),JSON.stringify(report,null,2)+"\n");
+console.log("PASS: plugin and UI syntax, manifest paths, 26 screen names, 3 edge specifications, button geometry, mock graph reachability, hidden layers, 8 contrast pairs, "+Object.keys(icons).length+" original icons exported.");
+console.log("These are offline tests; desktop Figma runtime is not tested.");

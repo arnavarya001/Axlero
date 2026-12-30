@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1200" viewBox="0 0 1440 1200" role="img" aria-label="CareBridge developer handoff"><title>CareBridge developer handoff</title>
+<rect x="0" y="0" width="1440" height="1200" rx="0" fill="#F3F7F8"/>
+<rect x="0" y="0" width="1440" height="138" rx="0" fill="#173B4A"/>
+<rect x="48" y="38" width="48" height="48" rx="12" fill="#12665E"/>
+<rect x="68.16" y="47.6" width="7.68" height="28.8" rx="2" fill="#FFFFFF"/>
+<rect x="57.6" y="58.16" width="28.8" height="7.68" rx="2" fill="#FFFFFF"/>
+<text x="114" y="69" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="700" fill="#FFFFFF" text-anchor="start">Developer handoff</text>
+<text x="114" y="102" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#E0F1EE" text-anchor="start">Design specifications · implementation and accessibility requirements</text>
+<rect x="48" y="185" width="1344" height="267" rx="16" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<text x="72" y="228" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700" fill="#172C39" text-anchor="start">01 · Desktop layout &amp; spacing</text>
+<rect x="72" y="263" width="264" height="158" rx="8" fill="#173B4A"/>
+<rect x="84" y="275" width="44" height="134" rx="4" fill="#E0F1EE"/>
+<rect x="137" y="275" width="187" height="21" rx="4" fill="#FFFFFF"/>
+<rect x="137" y="305" width="187" height="104" rx="4" fill="#E5EFF8"/>
+<text x="372" y="285" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#4F626D" text-anchor="start">Frame</text>
+<text x="565" y="285" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#172C39" text-anchor="start">1440 × 900 px desktop</text>
+<text x="372" y="329" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#4F626D" text-anchor="start">Sidebar / top bar</text>
+<text x="565" y="329" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#172C39" text-anchor="start">248 px / 80 px</text>
+<text x="372" y="373" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#4F626D" text-anchor="start">Content padding</text>
+<text x="565" y="373" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#172C39" text-anchor="start">38 px desktop margins · 16–24 px card gaps</text>
+<text x="372" y="417" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#4F626D" text-anchor="start">Responsive behavior</text>
+<text x="565" y="417" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#172C39" text-anchor="start">Collapse sidebar; stack cards; preserve control sizes</text>
+<rect x="48" y="474" width="1344" height="282" rx="16" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<text x="72" y="517" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700" fill="#172C39" text-anchor="start">02 · Component behavior</text>
+<text x="72" y="563" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#172C39" text-anchor="start">Booking</text>
+<text x="280" y="563" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#4F626D" text-anchor="start">Progressive 4-step flow with editable summary; keep selections when using Back.</text>
+<text x="72" y="608" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#172C39" text-anchor="start">Video call</text>
+<text x="280" y="608" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#4F626D" text-anchor="start">Visible microphone, camera and chat controls; explicit muted/off states; confirm ending.</text>
+<text x="72" y="653" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#172C39" text-anchor="start">Edge states</text>
+<text x="280" y="653" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#4F626D" text-anchor="start">Doctor late: keep place. Network drops: retry, audio-only and return to waiting room.</text>
+<text x="72" y="698" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#172C39" text-anchor="start">Records</text>
+<text x="280" y="698" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#4F626D" text-anchor="start">Display dates and clinician names; protect real records with authenticated access.</text>
+<rect x="48" y="778" width="1344" height="350" rx="16" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<text x="72" y="822" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700" fill="#172C39" text-anchor="start">03 · Accessibility &amp; validation checklist</text>
+<rect x="72" y="851" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#12665E" stroke-width="1"/>
+<text x="106" y="866" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#172C39" text-anchor="start">Body text 16px or larger; meaningful labels on all controls.</text>
+<rect x="72" y="890" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#12665E" stroke-width="1"/>
+<text x="106" y="905" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#172C39" text-anchor="start">48px minimum target for core actions; visible keyboard focus; logical tab order.</text>
+<rect x="72" y="929" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#12665E" stroke-width="1"/>
+<text x="106" y="944" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#172C39" text-anchor="start">Use text with icons for state changes; do not rely on color alone.</text>
+<rect x="72" y="968" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#12665E" stroke-width="1"/>
+<text x="106" y="983" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#172C39" text-anchor="start">Verify AA contrast with an accessibility plugin on all final Figma screens.</text>
+<rect x="72" y="1007" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#12665E" stroke-width="1"/>
+<text x="106" y="1022" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#172C39" text-anchor="start">Test larger text, keyboard navigation, screen reader behavior and error recovery.</text>
+<rect x="72" y="1046" width="20" height="20" rx="4" fill="#FFFFFF" stroke="#12665E" stroke-width="1"/>
+<text x="106" y="1061" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="500" fill="#172C39" text-anchor="start">Conduct usability sessions with older adults and document real findings.</text>
+<text x="72" y="1101" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#4F626D" text-anchor="start">Note: SVG files are visual design assets, not a functioning medical application or verified accessibility audit.</text>
+</svg>

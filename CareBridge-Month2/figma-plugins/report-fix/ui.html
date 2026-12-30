@@ -1,0 +1,24 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0;padding:18px;font:13px/1.5 Inter,Arial,sans-serif;background:var(--figma-color-bg,#fff);color:var(--figma-color-text,#172c39)}
+h2{margin:0 0 4px;font-size:20px}p{margin:6px 0 12px;color:var(--figma-color-text-secondary,#4f626d)}
+#status{padding:12px;background:var(--figma-color-bg-secondary,#eef6f5);border-radius:9px;white-space:pre-wrap;max-height:115px;overflow:auto}
+button{border:0;border-radius:8px;padding:11px;font:inherit;font-weight:600;cursor:pointer;width:100%;margin-top:10px}
+#run{background:#12665e;color:white}#close{background:var(--figma-color-bg-secondary,#eef6f5);color:var(--figma-color-text,#172c39)}
+button:disabled{opacity:.5;cursor:default}
+</style></head><body>
+<h2>CareBridge Report Fix</h2><p>Add the three missing report views and their navigation to the existing CareBridge project.</p>
+<div id="status" role="status" aria-live="polite">Ready. Your existing 137 prototype links will be preserved.</div>
+<button id="run">Add report screens + fix buttons</button><button id="close">Close</button>
+<script>
+const $=id=>document.getElementById(id);
+let finished=false;
+function send(type){parent.postMessage({pluginMessage:{type}},'*')}
+$('run').onclick=()=>{$('run').disabled=true;send('run')};$('close').onclick=()=>send('close');
+onmessage=e=>{const m=e.data.pluginMessage;if(!m)return;
+if(m.type==='busy'){$('run').disabled=true;$('close').disabled=true}
+if(m.type==='status')$('status').textContent=m.message;
+if(m.type==='done'){const r=m.report;finished=true;$('status').textContent=(r.skipped?'Finished with review needed':'Finished successfully')+'\n'+r.created+' new report screens · '+r.added+' added links · '+r.kept+' kept · '+r.skipped+' skipped\n'+r.errors.join('\n')}
+if(m.type==='error')$('status').textContent='Stopped: '+m.message;
+if(m.type==='idle'){$('run').disabled=finished;$('close').disabled=false}
+};
+</script></body></html>

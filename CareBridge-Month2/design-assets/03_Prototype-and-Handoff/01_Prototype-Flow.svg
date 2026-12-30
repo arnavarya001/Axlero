@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1050" viewBox="0 0 1440 1050" role="img" aria-label="CareBridge prototype flow map"><title>CareBridge prototype flow map</title>
+<rect x="0" y="0" width="1440" height="1050" rx="0" fill="#F3F7F8"/>
+<rect x="0" y="0" width="1440" height="138" rx="0" fill="#173B4A"/>
+<rect x="48" y="38" width="48" height="48" rx="12" fill="#12665E"/>
+<rect x="68.16" y="47.6" width="7.68" height="28.8" rx="2" fill="#FFFFFF"/>
+<rect x="57.6" y="58.16" width="28.8" height="7.68" rx="2" fill="#FFFFFF"/>
+<text x="114" y="69" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF" text-anchor="start">Prototype navigation map</text>
+<text x="114" y="102" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#E0F1EE" text-anchor="start">Connect frames manually in Figma · main booking and consultation path</text>
+<text x="48" y="194" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700" fill="#172C39" text-anchor="start">Booking path · start from Dashboard</text>
+<rect x="48" y="227" width="202" height="135" rx="12" fill="#E0F1EE" stroke="#12665E" stroke-width="1"/>
+<rect x="62" y="241" width="52" height="26" rx="13.0" fill="#12665E"/>
+<text x="88.0" y="258.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">01</text>
+<text x="64" y="295" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#172C39" text-anchor="start">Dashboard</text>
+<text x="64" y="320" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#4F626D" text-anchor="start">Book appointment</text>
+<rect x="274" y="227" width="202" height="135" rx="12" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="288" y="241" width="52" height="26" rx="13.0" fill="#E5EFF8"/>
+<text x="314.0" y="258.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#173B4A" text-anchor="middle">02</text>
+<text x="290" y="295" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#172C39" text-anchor="start">Find a doctor</text>
+<text x="290" y="320" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#4F626D" text-anchor="start">Continue</text>
+<rect x="500" y="227" width="202" height="135" rx="12" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="514" y="241" width="52" height="26" rx="13.0" fill="#E5EFF8"/>
+<text x="540.0" y="258.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#173B4A" text-anchor="middle">03</text>
+<text x="516" y="295" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#172C39" text-anchor="start">Choose time</text>
+<text x="516" y="320" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#4F626D" text-anchor="start">Continue</text>
+<rect x="726" y="227" width="202" height="135" rx="12" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="740" y="241" width="52" height="26" rx="13.0" fill="#E5EFF8"/>
+<text x="766.0" y="258.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#173B4A" text-anchor="middle">04</text>
+<text x="742" y="295" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#172C39" text-anchor="start">Symptoms</text>
+<text x="742" y="320" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#4F626D" text-anchor="start">Review booking</text>
+<rect x="952" y="227" width="202" height="135" rx="12" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="966" y="241" width="52" height="26" rx="13.0" fill="#E5EFF8"/>
+<text x="992.0" y="258.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#173B4A" text-anchor="middle">05</text>
+<text x="968" y="295" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#172C39" text-anchor="start">Review</text>
+<text x="968" y="320" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#4F626D" text-anchor="start">Confirm appointment</text>
+<rect x="1178" y="227" width="202" height="135" rx="12" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="1192" y="241" width="52" height="26" rx="13.0" fill="#E5EFF8"/>
+<text x="1218.0" y="258.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#173B4A" text-anchor="middle">06</text>
+<text x="1194" y="295" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#172C39" text-anchor="start">Confirmed</text>
+<text x="1194" y="320" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#4F626D" text-anchor="start">View appointments</text>
+<line x1="250" y1="295" x2="274" y2="295" stroke="#12665E" stroke-width="2" stroke-linecap="round"/>
+<g transform="translate(256 283) scale(1.0)" fill="none" stroke="#12665E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 5l7 7-7 7"/>
+</g>
+<line x1="476" y1="295" x2="500" y2="295" stroke="#12665E" stroke-width="2" stroke-linecap="round"/>
+<g transform="translate(482 283) scale(1.0)" fill="none" stroke="#12665E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 5l7 7-7 7"/>
+</g>
+<line x1="702" y1="295" x2="726" y2="295" stroke="#12665E" stroke-width="2" stroke-linecap="round"/>
+<g transform="translate(708 283) scale(1.0)" fill="none" stroke="#12665E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 5l7 7-7 7"/>
+</g>
+<line x1="928" y1="295" x2="952" y2="295" stroke="#12665E" stroke-width="2" stroke-linecap="round"/>
+<g transform="translate(934 283) scale(1.0)" fill="none" stroke="#12665E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 5l7 7-7 7"/>
+</g>
+<line x1="1154" y1="295" x2="1178" y2="295" stroke="#12665E" stroke-width="2" stroke-linecap="round"/>
+<g transform="translate(1160 283) scale(1.0)" fill="none" stroke="#12665E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 5l7 7-7 7"/>
+</g>
+<text x="48" y="417" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700" fill="#172C39" text-anchor="start">Consultation &amp; error recovery</text>
+<rect x="48" y="452" width="246" height="133" rx="12" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="62" y="466" width="52" height="26" rx="13.0" fill="#E5EFF8"/>
+<text x="88.0" y="483.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#173B4A" text-anchor="middle">07</text>
+<text x="64" y="520" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#172C39" text-anchor="start">Appointments</text>
+<text x="64" y="545" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#4F626D" text-anchor="start">Join waiting room</text>
+<rect x="320" y="452" width="246" height="133" rx="12" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="334" y="466" width="52" height="26" rx="13.0" fill="#E5EFF8"/>
+<text x="360.0" y="483.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#173B4A" text-anchor="middle">08</text>
+<text x="336" y="520" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#172C39" text-anchor="start">Waiting room</text>
+<text x="336" y="545" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#4F626D" text-anchor="start">Join video call</text>
+<rect x="592" y="452" width="246" height="133" rx="12" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="606" y="466" width="52" height="26" rx="13.0" fill="#E5EFF8"/>
+<text x="632.0" y="483.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#173B4A" text-anchor="middle">09</text>
+<text x="608" y="520" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#172C39" text-anchor="start">Active call</text>
+<text x="608" y="545" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#4F626D" text-anchor="start">End call / chat</text>
+<rect x="864" y="452" width="246" height="133" rx="12" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="878" y="466" width="52" height="26" rx="13.0" fill="#E5EFF8"/>
+<text x="904.0" y="483.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#173B4A" text-anchor="middle">15</text>
+<text x="880" y="520" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#172C39" text-anchor="start">Complete</text>
+<text x="880" y="545" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#4F626D" text-anchor="start">View prescriptions</text>
+<rect x="1136" y="452" width="246" height="133" rx="12" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="1150" y="466" width="52" height="26" rx="13.0" fill="#E5EFF8"/>
+<text x="1176.0" y="483.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#173B4A" text-anchor="middle">12</text>
+<text x="1152" y="520" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#172C39" text-anchor="start">Prescriptions</text>
+<text x="1152" y="545" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#4F626D" text-anchor="start">View record</text>
+<line x1="294" y1="517" x2="320" y2="517" stroke="#12665E" stroke-width="2" stroke-linecap="round"/>
+<g transform="translate(302 505) scale(1.0)" fill="none" stroke="#12665E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 5l7 7-7 7"/>
+</g>
+<line x1="566" y1="517" x2="592" y2="517" stroke="#12665E" stroke-width="2" stroke-linecap="round"/>
+<g transform="translate(574 505) scale(1.0)" fill="none" stroke="#12665E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 5l7 7-7 7"/>
+</g>
+<line x1="838" y1="517" x2="864" y2="517" stroke="#12665E" stroke-width="2" stroke-linecap="round"/>
+<g transform="translate(846 505) scale(1.0)" fill="none" stroke="#12665E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 5l7 7-7 7"/>
+</g>
+<line x1="1110" y1="517" x2="1136" y2="517" stroke="#12665E" stroke-width="2" stroke-linecap="round"/>
+<g transform="translate(1118 505) scale(1.0)" fill="none" stroke="#12665E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 5l7 7-7 7"/>
+</g>
+<rect x="48" y="661" width="246" height="140" rx="12" fill="#FFF0D7" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="62" y="675" width="52" height="26" rx="13.0" fill="#E5EFF8"/>
+<text x="88.0" y="692.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#173B4A" text-anchor="middle">10</text>
+<text x="64" y="729" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#172C39" text-anchor="start">Doctor delayed</text>
+<text x="64" y="754" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#4F626D" text-anchor="start">Return to waiting room</text>
+<rect x="320" y="661" width="246" height="140" rx="12" fill="#FCE9EB" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="334" y="675" width="52" height="26" rx="13.0" fill="#E5EFF8"/>
+<text x="360.0" y="692.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#173B4A" text-anchor="middle">11</text>
+<text x="336" y="729" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#172C39" text-anchor="start">Connection interrupted</text>
+<text x="336" y="754" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#4F626D" text-anchor="start">Retry or switch to audio</text>
+<rect x="592" y="661" width="246" height="140" rx="12" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="606" y="675" width="52" height="26" rx="13.0" fill="#E5EFF8"/>
+<text x="632.0" y="692.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#173B4A" text-anchor="middle">20</text>
+<text x="608" y="729" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#172C39" text-anchor="start">Audio-only</text>
+<text x="608" y="754" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#4F626D" text-anchor="start">Retry video / end call</text>
+<rect x="864" y="661" width="246" height="140" rx="12" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="878" y="675" width="52" height="26" rx="13.0" fill="#E5EFF8"/>
+<text x="904.0" y="692.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#173B4A" text-anchor="middle">17–19</text>
+<text x="880" y="729" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#172C39" text-anchor="start">Call states</text>
+<text x="880" y="754" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#4F626D" text-anchor="start">Mute, camera off, chat</text>
+<rect x="1136" y="661" width="246" height="140" rx="12" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<rect x="1150" y="675" width="52" height="26" rx="13.0" fill="#E5EFF8"/>
+<text x="1176.0" y="692.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#173B4A" text-anchor="middle">16</text>
+<text x="1152" y="729" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#172C39" text-anchor="start">Prescription details</text>
+<text x="1152" y="754" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#4F626D" text-anchor="start">Back to prescriptions</text>
+<line x1="171" y1="585" x2="171" y2="648" stroke="#CBD9DD" stroke-width="2" stroke-dasharray="5 6" stroke-linecap="round"/>
+<line x1="443" y1="585" x2="443" y2="648" stroke="#CBD9DD" stroke-width="2" stroke-dasharray="5 6" stroke-linecap="round"/>
+<line x1="715" y1="585" x2="715" y2="648" stroke="#CBD9DD" stroke-width="2" stroke-dasharray="5 6" stroke-linecap="round"/>
+<line x1="987" y1="585" x2="987" y2="648" stroke="#CBD9DD" stroke-width="2" stroke-dasharray="5 6" stroke-linecap="round"/>
+<line x1="1259" y1="585" x2="1259" y2="648" stroke="#CBD9DD" stroke-width="2" stroke-dasharray="5 6" stroke-linecap="round"/>
+<rect x="48" y="853" width="1344" height="146" rx="14" fill="#FFFFFF" stroke="#CBD9DD" stroke-width="1"/>
+<text x="72" y="893" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#172C39" text-anchor="start">Wiring instructions</text>
+<text x="72" y="929" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#4F626D" text-anchor="start">Select each button or group in Figma’s Prototype tab. Add an On click → Navigate to interaction to the destination screen. Use Smart Animate or Instant. Test back</text>
+<text x="72" y="953" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#4F626D" text-anchor="start">navigation, delay recovery, muted video states and the completed consultation flow.</text>
+</svg>

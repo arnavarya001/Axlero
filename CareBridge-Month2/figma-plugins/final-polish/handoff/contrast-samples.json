@@ -1,0 +1,58 @@
+[
+  {
+    "foreground": "surface/white",
+    "background": "brand/primary",
+    "ratio": 6.8,
+    "threshold": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "text/primary",
+    "background": "surface/canvas",
+    "ratio": 13.37,
+    "threshold": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "text/secondary",
+    "background": "surface/white",
+    "ratio": 6.36,
+    "threshold": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "brand/primary",
+    "background": "surface/teal",
+    "ratio": 5.82,
+    "threshold": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "state/error",
+    "background": "state/error-bg",
+    "ratio": 6,
+    "threshold": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "state/warning",
+    "background": "state/warning-bg",
+    "ratio": 5.97,
+    "threshold": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "brand/deep",
+    "background": "surface/info",
+    "ratio": 10.24,
+    "threshold": 4.5,
+    "pass": true
+  },
+  {
+    "foreground": "border/strong",
+    "background": "surface/white",
+    "ratio": 3.77,
+    "threshold": 3,
+    "pass": true
+  }
+]

@@ -1,0 +1,89 @@
+CAREBRIDGE AUTO DESIGNER | AXLERO MONTH 2
+Sajjad Dhuka — local Figma development plugin
+
+BHAI, YE 6 STEPS KARNA HAI:
+
+1. ZIP ko Extract Here karo. CareBridge-Auto-Designer folder khulega.
+2. Figma Desktop App (Windows) kholo, Chrome browser wala version nahi.
+   Agar app nahi hai, official site: https://www.figma.com/downloads/
+   Apne usi Figma account se sign in karo.
+3. Apna existing project Figma Desktop mein kholo:
+   Axlero Group 1:
+   https://www.figma.com/design/jvgWsWTPXvlxwqhKFkyjUb
+   Edit access zaruri hai. Pehle Group 1 file par run karo.
+   Safety: pehle Figma version save karo (ya apni file ki duplicate backup
+   copy bana lo). Original Research & Wireframes page ko nahi chhedna hai.
+4. Figma ke top-left menu > Plugins > Development >
+   Import new plugin from manifest... par click karo.
+   Extracted folder ka manifest.json select karo. Open dabao.
+5. Plugins > Development > CareBridge Auto Designer run karo.
+   Plugin pehle scan karega. Expected result: 20 screens, 1 UI Kit;
+   any missing original assets will be listed. Two handoff boards may be absent.
+   Jab Ready dikhe, "Arrange + connect + add handoff" click karo.
+   Complete hone tak wait karo. Plugin ko beech mein band mat karo.
+6. Status aur Figma canvas ka screenshot ChatGPT mein bhejo.
+   Close dabao. Dashboard select kar ke Present/Play mein demo test karo.
+
+What it does:
+- Reuses each exact named SVG-imported frame, not a second copy.
+- Separates kit from the screens; lays 01–20 out in 5 columns × 4 rows.
+- Imports missing assets from original SVGs bundled inside code.js.
+- Adds the original Prototype Flow and Developer Handoff boards to the
+  existing 06–07 page. Does not create extra pages.
+- Creates up to 137 On click → Navigate to links on subtle clickable rectangles.
+  Main route: dashboard → find doctor → choose time → symptoms → review →
+  confirm → appointments → waiting → video → complete → prescriptions → details.
+  Also supports delay, network interruption, audio-only, mute, camera-off and chat
+  as separate demo scenarios; includes sidebar routes.
+- Checks for pre-existing manual prototype reactions; skips those screens
+  rather than overwrite them. Existing plugin-generated links are reused.
+- Keeps unknown artwork untouched. Stops before edits if a known frame is
+  duplicated, locked, hidden, unexpectedly resized or transformed.
+- No API key, external server, Node.js, terminal command or internet permission
+  is needed by the plugin itself.
+
+If import fails because the plugin ID is not registered:
+Figma assigns a plugin ID when creating a development plugin.
+Create a new development plugin in Figma Desktop:
+Plugins > Development > New Plugin... > Figma design, with a UI template.
+Save it to a separate empty folder. Open its generated manifest.json using
+Notepad, copy its assigned id value, and paste that value over the id
+in this package's manifest.json (do not change the other fields).
+Then import this package's manifest again. If unsure, send a screenshot.
+The provided manifest uses a local template ID, not a published Community plugin.
+
+If the plugin reports a conflict or unexpected frame size:
+Stop and send the screenshot of the message. No need to delete anything.
+If interrupted during the run, inspect the result before rerunning.
+After closing the plugin, Figma Undo can revert its changes. The backup gives
+another recovery option. Do not overwrite a teammate's manual work.
+
+Limitations:
+- This is a classic development plugin, not a published plugin. Figma's
+  desktop app and edit access are required. The Figma plan supports development
+  plugins generally; workspace policies can still restrict them.
+- The current Figma service limitation prevents live testing here.
+  JavaScript syntax and mock API tests were completed, including reuse,
+  duplicate safeguards, layout overlap and reachability of all 20 screens.
+  Live SVG import, click targets and reaction behavior must be checked in Figma.
+- No actual video calling, patient records, input editing, booking or backend.
+  The prototype demonstrates fixed sample selections and one call state at a
+  time. Combined states, larger text, alternate doctor/date choices, sample
+  report details and other unsupported controls remain unlinked.
+- SVGs are design artwork, not true auto-layout components and variants.
+  Native component systems, accessibility/usability testing and assignment
+  rubric verification are still needed before final submission.
+- Run one project at a time; the plugin does not share files, purchase plans,
+  publish a plugin, or send data to an external service.
+
+Official Figma development instructions:
+https://help.figma.com/hc/en-us/articles/360042786733-Create-a-classic-plugin-for-development
+https://developers.figma.com/docs/plugins/manifest/
+https://developers.figma.com/docs/plugins/api/properties/nodes-reactions/
+
+Developer files:
+manifest.json   - imports plugin into Figma Desktop
+code.js         - bundled original SVG assets + Figma Plugin API logic
+ui.html         - plugin control panel
+plugin.source.js / data.generated.js - original readable source components
+TEST_LOCAL.cjs  - optional simulation test (node TEST_LOCAL.cjs)
